@@ -1,0 +1,95 @@
+{
+  "source": "Archived Silver Parquet via DuckDB",
+  "reference": "outputs/claude_mcp_analysis.md",
+  "window_start_utc": "2026-12-06T08:26:01.258Z",
+  "window_end_utc": "2026-12-06T08:41:01.258Z",
+  "window_inclusive": true,
+  "scope": "Original is_valid_snapshot filter",
+  "expected_mcp_results": {
+    "valid_snapshots": 18055,
+    "shortage_snapshots": 4816,
+    "shortage_pct": 26.67,
+    "station_count": 1157,
+    "snapshot_batches": 16,
+    "eligible_stations": 1148,
+    "always_short": 300,
+    "partially_short": 10,
+    "never_short": 838,
+    "always_empty": 62
+  },
+  "actual_duckdb_results": {
+    "valid_snapshots": 18055,
+    "shortage_snapshots": 4816,
+    "shortage_pct": 26.67,
+    "station_count": 1157,
+    "snapshot_batches": 16,
+    "eligible_stations": 1148,
+    "always_short": 300,
+    "partially_short": 10,
+    "never_short": 838,
+    "always_empty": 62
+  },
+  "expected_top5": [
+    "Orleans St & Merchandise Mart Plaza",
+    "University Ave & 57th St",
+    "Franklin St & Lake St",
+    "Rush St & Superior St",
+    "Kedzie Ave & Milwaukee Ave"
+  ],
+  "actual_top5": [
+    {
+      "station_name": "Orleans St & Merchandise Mart Plaza",
+      "valid_snapshots": 16,
+      "shortage_count": 16,
+      "shortage_rate": 1.0,
+      "avg_bikes": 0.0,
+      "capacity": 54
+    },
+    {
+      "station_name": "University Ave & 57th St",
+      "valid_snapshots": 16,
+      "shortage_count": 16,
+      "shortage_rate": 1.0,
+      "avg_bikes": 0.0,
+      "capacity": 48
+    },
+    {
+      "station_name": "Franklin St & Lake St",
+      "valid_snapshots": 16,
+      "shortage_count": 16,
+      "shortage_rate": 1.0,
+      "avg_bikes": 0.0,
+      "capacity": 40
+    },
+    {
+      "station_name": "Rush St & Superior St",
+      "valid_snapshots": 16,
+      "shortage_count": 16,
+      "shortage_rate": 1.0,
+      "avg_bikes": 0.0,
+      "capacity": 36
+    },
+    {
+      "station_name": "Kedzie Ave & Milwaukee Ave",
+      "valid_snapshots": 16,
+      "shortage_count": 16,
+      "shortage_rate": 1.0,
+      "avg_bikes": 0.0,
+      "capacity": 31
+    }
+  ],
+  "checks": {
+    "valid_snapshots": true,
+    "shortage_snapshots": true,
+    "shortage_pct": true,
+    "station_count": true,
+    "snapshot_batches": true,
+    "eligible_stations": true,
+    "always_short": true,
+    "partially_short": true,
+    "never_short": true,
+    "always_empty": true,
+    "top5_ranking": true
+  },
+  "all_checks_passed": true
+}

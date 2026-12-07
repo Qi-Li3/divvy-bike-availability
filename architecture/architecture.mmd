@@ -1,0 +1,13 @@
+flowchart LR
+  S[Divvy GBFS status and metadata\n2,085 locations per poll] --> R[Cloud Run collector]
+  C[Cloud Scheduler\nEvery minute] --> R
+  R --> B[(GCS Bronze\nraw JSON and CSV)]
+  T[Divvy trip history\n12 monthly ZIP/CSV archives] --> D[Trip downloader]
+  D --> B
+  B --> SP[Spark Structured Streaming\nand Spark batch transform]
+  SP --> SI[(GCS Silver\npartitioned Parquet)]
+  SP --> M[(MongoDB Atlas\nstations and recent 90-min status)]
+  SP -.-> CP[(GCS checkpoint)]
+  SI --> Q[DuckDB SQL\ncommitted Silver batches only]
+  Q --> G[(Gold\naggregates and charts)]
+  M --> A[Claude Code + MongoDB MCP\nread-only]

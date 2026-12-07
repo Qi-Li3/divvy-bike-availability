@@ -1,0 +1,38 @@
+{
+  "station_status_parquet_glob": "/home/qili060123/divvy-bike-availability/local_data/silver/station_status/**/*.parquet",
+  "trip_parquet_glob": "/home/qili060123/divvy-bike-availability/local_data/silver/trips/**/*.parquet",
+  "queries": {
+    "01_station_shortage_rank": {
+      "rows_returned": 1176,
+      "output": "outputs/01_station_shortage_rank.csv"
+    },
+    "02_shortage_by_hour": {
+      "rows_returned": 24,
+      "output": "outputs/02_shortage_by_hour.csv"
+    },
+    "03_shortage_episodes": {
+      "rows_returned": 491,
+      "output": "outputs/03_shortage_episodes.csv"
+    },
+    "04_trip_demand_by_station_hour": {
+      "rows_returned": 33773,
+      "output": "outputs/04_trip_demand_by_station_hour.csv"
+    },
+    "05_demand_vs_shortage": {
+      "rows_returned": 27400,
+      "output": "outputs/05_demand_vs_shortage.csv"
+    },
+    "06_member_casual_patterns": {
+      "rows_returned": 336,
+      "output": "outputs/06_member_casual_patterns.csv"
+    },
+    "07_data_quality": {
+      "rows_returned": 12,
+      "output": "outputs/07_data_quality.csv"
+    },
+    "08_availability_distribution": {
+      "rows_returned": 5,
+      "output": "outputs/08_availability_distribution.csv"
+    }
+  }
+}

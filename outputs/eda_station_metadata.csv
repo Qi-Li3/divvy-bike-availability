@@ -1,0 +1,3 @@
+has_station_code,stations,min_capacity,median_capacity,mean_capacity,max_capacity,capacity_le_2
+True,1184,4,15.0,15.668074324324325,72,0
+False,901,1,2.0,4.576026637069923,120,653

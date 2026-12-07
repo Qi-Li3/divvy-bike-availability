@@ -1,0 +1,25 @@
+{
+  "trips_rows": 6171721,
+  "trips_columns": 16,
+  "status_rows": 3290130,
+  "status_columns": 20,
+  "trip_duration": {
+    "min_minutes": 0.016666666666666666,
+    "mean_minutes": 15.204375797285715,
+    "median_minutes": 9.216666666666667,
+    "p95_minutes": 37.53333333333333,
+    "p99_minutes": 81.5,
+    "max_minutes": 1501.1,
+    "over_24h": 5342.0
+  },
+  "processed_snapshot_coverage": {
+    "first_snapshot_utc": "2026-12-06 04:58:05.858022",
+    "last_snapshot_utc": "2026-12-07 07:27:01.300433",
+    "snapshots": 1578,
+    "observed_minutes": 1578,
+    "expected_minutes": 1590,
+    "max_gap_seconds": 750.512592,
+    "gaps_over_120_seconds": 2
+  },
+  "eda_consistency_checks_passed": true
+}

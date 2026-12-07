@@ -1,0 +1,60 @@
+{
+  "validation_scope": "Original Spark validity rules",
+  "snapshots_checked": 3,
+  "total_bronze_rows_checked": 6255,
+  "total_silver_rows_checked": 6255,
+  "results": [
+    {
+      "source_file": "status_20261206T045805858022Z.json",
+      "snapshot_utc": "2026-12-06T04:58:05.858022+00:00",
+      "bronze_rows": 2085,
+      "silver_rows": 2085,
+      "duplicate_silver_rows": 0,
+      "missing_station_ids": 0,
+      "extra_station_ids": 0,
+      "mismatched_station_rows": 0,
+      "bronze_stale": 942,
+      "silver_stale": 942,
+      "bronze_valid": 1142,
+      "silver_valid": 1142,
+      "bronze_shortage": 303,
+      "silver_shortage": 303,
+      "passed": true
+    },
+    {
+      "source_file": "status_20261206T065901905843Z.json",
+      "snapshot_utc": "2026-12-06T06:59:01.905843+00:00",
+      "bronze_rows": 2085,
+      "silver_rows": 2085,
+      "duplicate_silver_rows": 0,
+      "missing_station_ids": 0,
+      "extra_station_ids": 0,
+      "mismatched_station_rows": 0,
+      "bronze_stale": 948,
+      "silver_stale": 948,
+      "bronze_valid": 1136,
+      "silver_valid": 1136,
+      "bronze_shortage": 297,
+      "silver_shortage": 297,
+      "passed": true
+    },
+    {
+      "source_file": "status_20261206T085008685897Z.json",
+      "snapshot_utc": "2026-12-06T08:50:08.685897+00:00",
+      "bronze_rows": 2085,
+      "silver_rows": 2085,
+      "duplicate_silver_rows": 0,
+      "missing_station_ids": 0,
+      "extra_station_ids": 0,
+      "mismatched_station_rows": 0,
+      "bronze_stale": 957,
+      "silver_stale": 957,
+      "bronze_valid": 1127,
+      "silver_valid": 1127,
+      "bronze_shortage": 297,
+      "silver_shortage": 297,
+      "passed": true
+    }
+  ],
+  "all_checks_passed": true
+}

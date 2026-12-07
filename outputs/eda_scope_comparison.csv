@@ -1,0 +1,3 @@
+has_station_code,snapshots,stale_snapshots,valid_snapshots,shortage_snapshots
+True,1868352,79185,1787782,474032
+False,1421778,1421778,0,0

@@ -1,0 +1,19 @@
+{
+  "silver_status_rows": 3290130,
+  "distinct_stations": 2085,
+  "distinct_snapshots": 1578,
+  "first_snapshot_utc": "2026-12-06 04:58:05.858022",
+  "last_snapshot_utc": "2026-12-07 07:27:01.300433",
+  "coverage_hours": 26.482067336388887,
+  "duplicate_status_rows": 0,
+  "trip_rows": 6171721,
+  "duplicate_trip_ids": 0,
+  "target_snapshots": 1526,
+  "matched_target_snapshots": 1526,
+  "missing_target_snapshots": 0,
+  "additional_snapshots": 52,
+  "min_rows_per_snapshot": 2085,
+  "max_rows_per_snapshot": 2085,
+  "matches_recovery_row_count": true,
+  "all_checks_passed": true
+}

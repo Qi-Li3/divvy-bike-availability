@@ -1,0 +1,298 @@
+{
+  "job_id": "e50f9132e65343f8a99b52800895325e",
+  "previous_last_committed_batch": 34,
+  "first_recovery_batch": 35,
+  "last_committed_batch": 90,
+  "trigger_interval_seconds": 30,
+  "max_files_per_trigger": 30,
+  "first_recovery_batch_rows": 62550,
+  "first_recovery_batch_duration_seconds": 47.402,
+  "first_batch_rows_per_second": 1319.564575334374,
+  "recovery_committed_batches": 56,
+  "recovery_rows": 2827260,
+  "pre_recovery_silver_rows": 462870,
+  "estimated_total_silver_rows": 3290130,
+  "target_snapshots": 1526,
+  "batches": [
+    {
+      "batch_id": 35,
+      "rows": 62550,
+      "estimated_snapshots": 30.0
+    },
+    {
+      "batch_id": 36,
+      "rows": 62550,
+      "estimated_snapshots": 30.0
+    },
+    {
+      "batch_id": 37,
+      "rows": 62550,
+      "estimated_snapshots": 30.0
+    },
+    {
+      "batch_id": 38,
+      "rows": 62550,
+      "estimated_snapshots": 30.0
+    },
+    {
+      "batch_id": 39,
+      "rows": 62550,
+      "estimated_snapshots": 30.0
+    },
+    {
+      "batch_id": 40,
+      "rows": 62550,
+      "estimated_snapshots": 30.0
+    },
+    {
+      "batch_id": 41,
+      "rows": 62550,
+      "estimated_snapshots": 30.0
+    },
+    {
+      "batch_id": 42,
+      "rows": 62550,
+      "estimated_snapshots": 30.0
+    },
+    {
+      "batch_id": 43,
+      "rows": 62550,
+      "estimated_snapshots": 30.0
+    },
+    {
+      "batch_id": 44,
+      "rows": 62550,
+      "estimated_snapshots": 30.0
+    },
+    {
+      "batch_id": 45,
+      "rows": 62550,
+      "estimated_snapshots": 30.0
+    },
+    {
+      "batch_id": 46,
+      "rows": 62550,
+      "estimated_snapshots": 30.0
+    },
+    {
+      "batch_id": 47,
+      "rows": 62550,
+      "estimated_snapshots": 30.0
+    },
+    {
+      "batch_id": 48,
+      "rows": 62550,
+      "estimated_snapshots": 30.0
+    },
+    {
+      "batch_id": 49,
+      "rows": 62550,
+      "estimated_snapshots": 30.0
+    },
+    {
+      "batch_id": 50,
+      "rows": 62550,
+      "estimated_snapshots": 30.0
+    },
+    {
+      "batch_id": 51,
+      "rows": 62550,
+      "estimated_snapshots": 30.0
+    },
+    {
+      "batch_id": 52,
+      "rows": 62550,
+      "estimated_snapshots": 30.0
+    },
+    {
+      "batch_id": 53,
+      "rows": 62550,
+      "estimated_snapshots": 30.0
+    },
+    {
+      "batch_id": 54,
+      "rows": 62550,
+      "estimated_snapshots": 30.0
+    },
+    {
+      "batch_id": 55,
+      "rows": 62550,
+      "estimated_snapshots": 30.0
+    },
+    {
+      "batch_id": 56,
+      "rows": 62550,
+      "estimated_snapshots": 30.0
+    },
+    {
+      "batch_id": 57,
+      "rows": 62550,
+      "estimated_snapshots": 30.0
+    },
+    {
+      "batch_id": 58,
+      "rows": 62550,
+      "estimated_snapshots": 30.0
+    },
+    {
+      "batch_id": 59,
+      "rows": 62550,
+      "estimated_snapshots": 30.0
+    },
+    {
+      "batch_id": 60,
+      "rows": 62550,
+      "estimated_snapshots": 30.0
+    },
+    {
+      "batch_id": 61,
+      "rows": 62550,
+      "estimated_snapshots": 30.0
+    },
+    {
+      "batch_id": 62,
+      "rows": 62550,
+      "estimated_snapshots": 30.0
+    },
+    {
+      "batch_id": 63,
+      "rows": 62550,
+      "estimated_snapshots": 30.0
+    },
+    {
+      "batch_id": 64,
+      "rows": 62550,
+      "estimated_snapshots": 30.0
+    },
+    {
+      "batch_id": 65,
+      "rows": 62550,
+      "estimated_snapshots": 30.0
+    },
+    {
+      "batch_id": 66,
+      "rows": 62550,
+      "estimated_snapshots": 30.0
+    },
+    {
+      "batch_id": 67,
+      "rows": 62550,
+      "estimated_snapshots": 30.0
+    },
+    {
+      "batch_id": 68,
+      "rows": 62550,
+      "estimated_snapshots": 30.0
+    },
+    {
+      "batch_id": 69,
+      "rows": 62550,
+      "estimated_snapshots": 30.0
+    },
+    {
+      "batch_id": 70,
+      "rows": 62550,
+      "estimated_snapshots": 30.0
+    },
+    {
+      "batch_id": 71,
+      "rows": 62550,
+      "estimated_snapshots": 30.0
+    },
+    {
+      "batch_id": 72,
+      "rows": 62550,
+      "estimated_snapshots": 30.0
+    },
+    {
+      "batch_id": 73,
+      "rows": 62550,
+      "estimated_snapshots": 30.0
+    },
+    {
+      "batch_id": 74,
+      "rows": 62550,
+      "estimated_snapshots": 30.0
+    },
+    {
+      "batch_id": 75,
+      "rows": 62550,
+      "estimated_snapshots": 30.0
+    },
+    {
+      "batch_id": 76,
+      "rows": 62550,
+      "estimated_snapshots": 30.0
+    },
+    {
+      "batch_id": 77,
+      "rows": 62550,
+      "estimated_snapshots": 30.0
+    },
+    {
+      "batch_id": 78,
+      "rows": 43785,
+      "estimated_snapshots": 21.0
+    },
+    {
+      "batch_id": 79,
+      "rows": 62550,
+      "estimated_snapshots": 30.0
+    },
+    {
+      "batch_id": 80,
+      "rows": 10425,
+      "estimated_snapshots": 5.0
+    },
+    {
+      "batch_id": 81,
+      "rows": 2085,
+      "estimated_snapshots": 1.0
+    },
+    {
+      "batch_id": 82,
+      "rows": 2085,
+      "estimated_snapshots": 1.0
+    },
+    {
+      "batch_id": 83,
+      "rows": 2085,
+      "estimated_snapshots": 1.0
+    },
+    {
+      "batch_id": 84,
+      "rows": 2085,
+      "estimated_snapshots": 1.0
+    },
+    {
+      "batch_id": 85,
+      "rows": 2085,
+      "estimated_snapshots": 1.0
+    },
+    {
+      "batch_id": 86,
+      "rows": 2085,
+      "estimated_snapshots": 1.0
+    },
+    {
+      "batch_id": 87,
+      "rows": 2085,
+      "estimated_snapshots": 1.0
+    },
+    {
+      "batch_id": 88,
+      "rows": 2085,
+      "estimated_snapshots": 1.0
+    },
+    {
+      "batch_id": 89,
+      "rows": 2085,
+      "estimated_snapshots": 1.0
+    },
+    {
+      "batch_id": 90,
+      "rows": 2085,
+      "estimated_snapshots": 1.0
+    }
+  ]
+}

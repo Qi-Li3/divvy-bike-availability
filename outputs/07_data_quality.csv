@@ -1,0 +1,13 @@
+metric,value
+trip_rows,6171721.0
+trip_missing_start_station_id,1289476.0
+trip_missing_end_station_id,1355467.0
+trip_duration_over_24h,5342.0
+station_status_rows,3290130.0
+station_status_missing_station_id,0.0
+station_status_missing_station_name,0.0
+station_status_missing_bikes,0.0
+station_status_negative_bikes,0.0
+station_status_stale_reports,1500963.0
+station_status_valid_physical,1787782.0
+station_status_shortage,474032.0

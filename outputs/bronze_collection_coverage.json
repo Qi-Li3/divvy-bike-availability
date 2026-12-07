@@ -1,0 +1,14 @@
+{
+  "scope": "Bronze recovery target captured before restart",
+  "first_snapshot_utc": "2026-12-06T04:58:05.858022+00:00",
+  "last_snapshot_utc": "2026-12-07T06:35:04.197518+00:00",
+  "total_snapshots": 1526,
+  "coverage_hours": 25.616205415555555,
+  "expected_minute_slots": 1538,
+  "observed_minute_slots": 1526,
+  "missing_minute_slots": 12,
+  "duplicate_minute_slots": 0,
+  "minute_coverage_pct": 99.21976592977893,
+  "max_gap_seconds": 750.512592,
+  "gaps_over_120_seconds": 2
+}

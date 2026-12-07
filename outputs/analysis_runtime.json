@@ -1,0 +1,8 @@
+{
+  "trip_rows": 6171721,
+  "station_status_rows": 3290130,
+  "duckdb_query_count": 8,
+  "run_queries_wall_seconds": 18.145,
+  "run_eda_wall_seconds": 6.138,
+  "total_analysis_wall_seconds": 24.283
+}

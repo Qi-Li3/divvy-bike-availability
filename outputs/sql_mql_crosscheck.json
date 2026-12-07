@@ -1,0 +1,16 @@
+{
+  "window_start_utc": "2026-12-06T07:25:00+00:00",
+  "window_end_utc": "2026-12-06T08:25:00+00:00",
+  "duckdb": {
+    "valid_snapshots": 68008,
+    "shortage_snapshots": 18193,
+    "shortage_rate": 0.26751264557110926
+  },
+  "mongodb_mql": {
+    "valid_snapshots": 68008,
+    "shortage_snapshots": 18193,
+    "shortage_rate": 0.26751264557110926
+  },
+  "counts_match": true,
+  "rate_difference": 0.0
+}

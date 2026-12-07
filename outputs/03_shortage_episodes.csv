@@ -1,0 +1,492 @@
+station_id,station_name,shortage_episodes,shortage_snapshots
+a3a48d5c-a135-11e9-9cda-0a87ae2ba916,Elston Ave & Cortland St,200.0,1220.0
+2020809814916515864,Menard Ave & Milwaukee Ave,128.0,1203.0
+1978857650118994914,Indiana Ave & 133rd St,125.0,1292.0
+a3b1db23-a135-11e9-9cda-0a87ae2ba916,Kostner Ave & Adams St,124.0,1243.0
+1961472602929588766,Long Ave & Diversey Ave,123.0,1335.0
+1962566552401003212,Oconto Ave & Belmont Ave,119.0,766.0
+2184825100143886810,Kenneth Ave & 50th St,115.0,1358.0
+2185938651906372480,Lavergne Ave & 46th St,113.0,1225.0
+1958859390231356014,Tripp Ave & 15th St,112.0,630.0
+1879437308430949172,Springfield Ave & 80th St,105.0,1223.0
+1945195369201185184,Kildare Ave & 47th St,103.0,1074.0
+2192603399274832178,Monitor Ave & Fullerton Ave,102.0,1125.0
+2197048925058850020,Woodlawn Ave & 103rd St,101.0,1176.0
+1958860132283810038,Kilbourn Ave & 49th St,100.0,1390.0
+2225993076743664360,Honore St & 71st St,100.0,1227.0
+2210387851258904906,Elston Ave & Henderson St,99.0,1363.0
+1936566487749193740,Harding Ave & Chicago Ave,97.0,1256.0
+2265023285046353730,Racine Ave & 82nd St,94.0,1381.0
+2189686778565177118,Harlem Ave & Roscoe St,94.0,1274.0
+1942112671760511044,Monitor Ave & Division St,93.0,1325.0
+2204171310211851732,Francisco Ave & Hollywood Ave,90.0,939.0
+2246597897373704844,Ashland Ave & Payne St,88.0,1328.0
+1934288056893243658,Kostner Ave & Bryn Mawr Ave,87.0,1381.0
+2150298404205650896,Blackstone Ave & 53rd St,87.0,457.0
+1952605912741636714,Cicero Ave & Wellington Ave,86.0,1413.0
+2214937709073941248,Whipple St & Roosevelt Rd,85.0,1403.0
+1934289361049585738,California Ave & 36th St,82.0,1427.0
+1939906971867155378,Archer Ave & Homan Ave,82.0,1394.0
+2189712357764865178,Narragansett Ave & School St,79.0,1422.0
+2206674953022716066,Virginia Ave & Catalpa Ave,78.0,1105.0
+1932496568454183892,Central Ave & Altgeld St,76.0,1408.0
+1934289944388426278,Fairfield Ave & 44th St,73.0,716.0
+1936582560225114270,Grace St & Cicero Ave,69.0,979.0
+1970688691992443350,Shields Ave & 57th St,67.0,1449.0
+1981450681586989620,Mason Ave & Montrose Ave,66.0,1457.0
+2210387618732456004,Sacramento Blvd & Addison St,62.0,1467.0
+1963305045676278322,Milwaukee Ave & Agatite Ave,61.0,755.0
+1974452106772983826,Mozart St & Jackson Blvd,61.0,547.0
+2211980152295771728,Sacramento Blvd & Fulton St,55.0,740.0
+2059374037671818134,Central & Elston,54.0,1457.0
+1958859209051740602,California Ave & Madison St,53.0,1484.0
+2245701723851962616,Maple Ave & Grove St,51.0,692.0
+2202217293959060352,Central Ave & Parker Ave,49.0,1493.0
+2144742400386513746,Halsted St & Melrose St,49.0,1464.0
+2030108974061988752,Cumberland Ave & Catherine Ave,46.0,1482.0
+2199275602477022666,Avers Ave & 103rd St,44.0,1490.0
+1989675458983138282,Pulaski Rd & Ann Lurie Pl,41.0,1510.0
+1943243743326460398,Francisco Ave & 47th St,40.0,1514.0
+1984756450139626426,Avers Ave & 16th St,36.0,1230.0
+a3b2ec43-a135-11e9-9cda-0a87ae2ba916,Elmwood Ave & Austin St,35.0,344.0
+1989627762882635936,Sacramento Ave & 51st St,34.0,1525.0
+2142960538272023440,Marshfield Ave & Wabansia Ave,30.0,1451.0
+a3a7cd56-a135-11e9-9cda-0a87ae2ba916,Laflin St & Cullerton St,29.0,1547.0
+2013067286975627866,Loomis St & 95th St,29.0,1537.0
+1992234898774407528,Pulaski Rd & 60th Pl,23.0,1534.0
+2214504720540875974,Troy St & Grace St,22.0,1231.0
+a3aca790-a135-11e9-9cda-0a87ae2ba916,Artesian Ave & Hubbard St,22.0,741.0
+1975534406854476324,Baltimore Ave & 133rd St,21.0,1548.0
+a3a72012-a135-11e9-9cda-0a87ae2ba916,Rush St & Cedar St,20.0,1426.0
+a3b36d8a-a135-11e9-9cda-0a87ae2ba916,Michigan Ave & 8th St,20.0,76.0
+a3b29fae-a135-11e9-9cda-0a87ae2ba916,Stony Island Ave & 82nd St,16.0,1507.0
+2207102109220165412,Lavergne Ave & Archer Ave,15.0,1545.0
+2246595749089478166,Northwestern Main Campus,12.0,360.0
+2132204879062053464,Wood St & Cortland St,11.0,1542.0
+1955858510671552648,Kilbourn Ave & Diversey Ave,11.0,153.0
+2222994273483824762,Long Ave & Northwest Hwy,9.0,1568.0
+a3a80512-a135-11e9-9cda-0a87ae2ba916,Damen Ave & Cortland St,9.0,994.0
+a3a593fc-a135-11e9-9cda-0a87ae2ba916,Wilton Ave & Belmont Ave,9.0,821.0
+a3aa4017-a135-11e9-9cda-0a87ae2ba916,Broadway & Waveland Ave,8.0,1016.0
+1963672098315411610,Pulaski Rd & 54th St,7.0,1571.0
+a3a89488-a135-11e9-9cda-0a87ae2ba916,Woodlawn Ave & 55th St,7.0,1413.0
+a3a634dd-a135-11e9-9cda-0a87ae2ba916,State St & 33rd St,7.0,1084.0
+a3ad8072-a135-11e9-9cda-0a87ae2ba916,University Ave & 57th St,7.0,870.0
+a3aab0b6-a135-11e9-9cda-0a87ae2ba916,Clark St & Winnemac Ave,7.0,708.0
+a3ad8fd9-a135-11e9-9cda-0a87ae2ba916,Ellis Ave & 60th St,7.0,690.0
+1879438378503419960,Richmond St & Lincoln Ave,6.0,1564.0
+2108035409441534756,Green St & Lake St ,6.0,1509.0
+a3a8711c-a135-11e9-9cda-0a87ae2ba916,Morgan St & Polk St,6.0,1461.0
+1ce9b7b2-6ef1-4e3b-abd4-85dedaf0ee65,State St & Chicago Ave,6.0,1394.0
+a3a56ae5-a135-11e9-9cda-0a87ae2ba916,900 W Harrison St,6.0,1365.0
+2064974399404579678,Clark St & Newport St,6.0,1271.0
+a3a9fc75-a135-11e9-9cda-0a87ae2ba916,Wells St & Evergreen Ave,6.0,1002.0
+a3a3fb5d-a135-11e9-9cda-0a87ae2ba916,Ashland Ave & Augusta Blvd,6.0,930.0
+8995498f-1209-4b06-9317-01cd695b3b61,Franklin St & Illinois St,6.0,821.0
+2211895655445329726,Albany Ave & Belmont Ave,6.0,559.0
+a3a41af5-a135-11e9-9cda-0a87ae2ba916,Franklin St & Jackson Blvd,6.0,541.0
+a3a4ea00-a135-11e9-9cda-0a87ae2ba916,Daley Center Plaza,6.0,492.0
+a3a840a6-a135-11e9-9cda-0a87ae2ba916,Sheridan Rd & Montrose Ave,6.0,487.0
+a3aa91f4-a135-11e9-9cda-0a87ae2ba916,Southport Ave & Diversey Pkwy,6.0,311.0
+2207048336540083862,Central Park Ave & Ohio St,6.0,60.0
+1866476160171649058,Damen Ave & Coulter St,5.0,1574.0
+2096535401636666136,Aberdeen St & Carroll Ave,5.0,1557.0
+a3adce47-a135-11e9-9cda-0a87ae2ba916,Central Park Ave & Ogden Ave,5.0,1554.0
+2269494083508538064,Fairbanks Ct & Erie St,5.0,1552.0
+2220092137003328362,Winthrop Ave & Bryn Mawr Ave,5.0,1488.0
+a3a9607f-a135-11e9-9cda-0a87ae2ba916,Kedzie Ave & Milwaukee Ave,5.0,1487.0
+2133966431192650344,Wacker Dr & Randolph St,5.0,1377.0
+a3a3c696-a135-11e9-9cda-0a87ae2ba916,Sheffield Ave & Kingsbury St,5.0,1376.0
+a3a478c9-a135-11e9-9cda-0a87ae2ba916,Ogden Ave & Chicago Ave,5.0,1359.0
+a3a78bc0-a135-11e9-9cda-0a87ae2ba916,Columbus Dr & Randolph St,5.0,1337.0
+2178904806732191280,Riverside Plaza & Adams St,5.0,1334.0
+2172972052596651782,Monticello Ave & Diversey Ave,5.0,1333.0
+a3a7f0ba-a135-11e9-9cda-0a87ae2ba916,Damen Ave & Madison St,5.0,1324.0
+a3b00b3a-a135-11e9-9cda-0a87ae2ba916,Richmond St & Diversey Ave,5.0,1318.0
+a3a72fc4-a135-11e9-9cda-0a87ae2ba916,Wells St & Polk St,5.0,1053.0
+2136568776043912090,Sedgwick St & Chicago Ave,5.0,893.0
+2283585115399584460,Clark St & Lake St,5.0,798.0
+a3a5c96f-a135-11e9-9cda-0a87ae2ba916,Lincoln Ave & Fullerton Ave,5.0,710.0
+a3a762a1-a135-11e9-9cda-0a87ae2ba916,Stave St & Armitage Ave,5.0,571.0
+a3aa6e51-a135-11e9-9cda-0a87ae2ba916,Lakeview Ave & Fullerton Pkwy,5.0,466.0
+a3ac2671-a135-11e9-9cda-0a87ae2ba916,Halsted St & Wrightwood Ave,5.0,457.0
+2127352974007087978,Clark St & Eddy St ,5.0,344.0
+a3a9cafa-a135-11e9-9cda-0a87ae2ba916,Halsted St & Maxwell St,5.0,343.0
+a3a61a0b-a135-11e9-9cda-0a87ae2ba916,Sedgwick St & Webster Ave,5.0,265.0
+a3aa2ff4-a135-11e9-9cda-0a87ae2ba916,Clark St & Schiller St,5.0,201.0
+a3a4daa1-a135-11e9-9cda-0a87ae2ba916,Clinton St & Madison St,5.0,176.0
+a3b47cbc-a135-11e9-9cda-0a87ae2ba916,Damen Ave & Lake St,5.0,117.0
+a3b4a05c-a135-11e9-9cda-0a87ae2ba916,Lincolnwood Dr & Central St,5.0,62.0
+a3a9ecff-a135-11e9-9cda-0a87ae2ba916,Larrabee St & Armitage Ave,4.0,1577.0
+2256465664725929896,Ravenswood Ave & Sunnyside Ave,4.0,1577.0
+2218246099267533948,Franklin St & Randolph St,4.0,1575.0
+2272079023480114172,Peoria St & Washington Blvd,4.0,1574.0
+a3af71a9-a135-11e9-9cda-0a87ae2ba916,Kedzie Ave & Foster Ave,4.0,1571.0
+a3af5804-a135-11e9-9cda-0a87ae2ba916,Ridge Blvd & Touhy Ave,4.0,1568.0
+a3ad7b51-a135-11e9-9cda-0a87ae2ba916,DuSable Museum,4.0,1566.0
+a3ac9d43-a135-11e9-9cda-0a87ae2ba916,Western Ave & Walton St,4.0,1522.0
+2116941558607507816,Peoria St & Kinzie St,4.0,1508.0
+a3b0ccad-a135-11e9-9cda-0a87ae2ba916,Ridge Blvd & Howard St,4.0,1493.0
+2123427060109083116,Lincoln Ave & Montana St,4.0,1482.0
+a3b01a86-a135-11e9-9cda-0a87ae2ba916,Campbell Ave & Fullerton Ave,4.0,1455.0
+a3a80f32-a135-11e9-9cda-0a87ae2ba916,Milwaukee Ave & Rockwell St,4.0,1413.0
+2265362184138796866,Inner Lakeshore Dr & Waveland Ave,4.0,1390.0
+2147701475268802856,Halsted St & Court Pl,4.0,1381.0
+a3afe1dc-a135-11e9-9cda-0a87ae2ba916,Western Ave & Roscoe St,4.0,1362.0
+2132145448121002368,Damen Ave & St Paul Ave,4.0,1356.0
+a3ad3d08-a135-11e9-9cda-0a87ae2ba916,Prairie Ave & 43rd St,4.0,1332.0
+a3aa1b5b-a135-11e9-9cda-0a87ae2ba916,Paulina St & Montrose Ave,4.0,1322.0
+a3b477ac-a135-11e9-9cda-0a87ae2ba916,Hoyne Ave & Balmoral Ave,4.0,1321.0
+a3a859c4-a135-11e9-9cda-0a87ae2ba916,MLK Jr Dr & 29th St,4.0,1271.0
+2103281785461334546,Franklin St & Washington St,4.0,1240.0
+a3a6ce53-a135-11e9-9cda-0a87ae2ba916,Clark St & Wellington Ave,4.0,1140.0
+a3b3a0c8-a135-11e9-9cda-0a87ae2ba916,Orleans St & Hubbard St,4.0,1115.0
+a3a5b496-a135-11e9-9cda-0a87ae2ba916,California Ave & Milwaukee Ave,4.0,1041.0
+2277992214757166362,Beacon St & Sunnyside Ave,4.0,1031.0
+a3a73ef1-a135-11e9-9cda-0a87ae2ba916,State St & 19th St,4.0,1006.0
+a3a4ac3f-a135-11e9-9cda-0a87ae2ba916,Sheffield Ave & Fullerton Ave,4.0,968.0
+a3a4f46b-a135-11e9-9cda-0a87ae2ba916,Michigan Ave & Oak St,4.0,965.0
+a3b372b1-a135-11e9-9cda-0a87ae2ba916,Dearborn St & Van Buren St,4.0,957.0
+a3ad2843-a135-11e9-9cda-0a87ae2ba916,Lake Park Ave & 35th St,4.0,952.0
+a3a44476-a135-11e9-9cda-0a87ae2ba916,State St & Randolph St,4.0,931.0
+a3a7be40-a135-11e9-9cda-0a87ae2ba916,Paulina St & 18th St,4.0,922.0
+a3a715ce-a135-11e9-9cda-0a87ae2ba916,Clinton St & 18th St,4.0,897.0
+a3a7f5ea-a135-11e9-9cda-0a87ae2ba916,California Ave & Division St,4.0,882.0
+a3b4399a-a135-11e9-9cda-0a87ae2ba916,Smith Park,4.0,874.0
+2129148164045400658,Dearborn St & Division St,4.0,868.0
+a3b3634c-a135-11e9-9cda-0a87ae2ba916,Aberdeen St & Randolph St,4.0,811.0
+a3a57a52-a135-11e9-9cda-0a87ae2ba916,Green St & Washington Blvd,4.0,735.0
+a3b0e657-a135-11e9-9cda-0a87ae2ba916,Greenview Ave & Jarvis Ave,4.0,726.0
+a3a9bbf0-a135-11e9-9cda-0a87ae2ba916,Halsted St & 35th St,4.0,666.0
+a3ad711d-a135-11e9-9cda-0a87ae2ba916,Ellis Ave & 55th St,4.0,660.0
+a3aab5c1-a135-11e9-9cda-0a87ae2ba916,Clark St & Leland Ave,4.0,634.0
+2277268816800494490,Wabash Ave & Wacker Pl,4.0,577.0
+a3a94bc8-a135-11e9-9cda-0a87ae2ba916,Broadway & Sheridan Rd,4.0,553.0
+2259051415615903576,Damen Ave & Rogers St,4.0,539.0
+a3af7c0e-a135-11e9-9cda-0a87ae2ba916,Lincoln Ave & Winona St,4.0,432.0
+a3a4591a-a135-11e9-9cda-0a87ae2ba916,Larrabee St & Kingsbury St 1,4.0,330.0
+a3b481e1-a135-11e9-9cda-0a87ae2ba916,Wood St & Augusta Blvd,4.0,327.0
+2128788290981175550,Dearborn St & Maple St,4.0,277.0
+a3b0060d-a135-11e9-9cda-0a87ae2ba916,Central Park Ave & Elbridge Ave,4.0,208.0
+a3af3bac-a135-11e9-9cda-0a87ae2ba916,Broadway & Ridge Ave,4.0,151.0
+a3a9309d-a135-11e9-9cda-0a87ae2ba916,Clarendon Ave & Leland Ave,4.0,115.0
+2056811709817405946,Milwaukee Ave & Highland Ave,4.0,65.0
+1867616044298100822,Springfield Ave & North Ave,3.0,1578.0
+a3a743ff-a135-11e9-9cda-0a87ae2ba916,MLK Jr Dr & Pershing Rd,3.0,1578.0
+a3b0e141-a135-11e9-9cda-0a87ae2ba916,Wolcott Ave & Fargo Ave,3.0,1578.0
+2289939100500246548,Bloomingdale Ave & Kimball Ave,3.0,1578.0
+732c9f35-0c82-4128-acc3-2cf447298b1d,Major Taylor Trail & 124th St,3.0,1578.0
+a3b4aa91-a135-11e9-9cda-0a87ae2ba916,South Chicago Ave & Elliot Ave,3.0,1578.0
+a3af2737-a135-11e9-9cda-0a87ae2ba916,Clark St & Elmdale Ave,3.0,1578.0
+a3b2c87c-a135-11e9-9cda-0a87ae2ba916,Kilbourn Ave & Milwaukee Ave,3.0,1578.0
+a3b0d1d5-a135-11e9-9cda-0a87ae2ba916,Paulina St & Howard St,3.0,1578.0
+a3b143aa-a135-11e9-9cda-0a87ae2ba916,Cicero Ave & Quincy St,3.0,1578.0
+a3b21de7-a135-11e9-9cda-0a87ae2ba916,Ashland Ave & Garfield Blvd,3.0,1578.0
+b43a9764-2b1d-4fa0-a13f-7e05eddc7fcd,Western Ave & 111th St,3.0,1578.0
+2148486988012384726,Wabash Ave & Jackson Blvd,3.0,1578.0
+a3a84ab4-a135-11e9-9cda-0a87ae2ba916,Sangamon St & Washington Blvd,3.0,1578.0
+a3aae35a-a135-11e9-9cda-0a87ae2ba916,Calumet Ave & 35th St,3.0,1578.0
+a3b305e7-a135-11e9-9cda-0a87ae2ba916,Chicago Ave & Sheridan Rd,3.0,1578.0
+1890604506489868740,Mango Ave & Diversey Ave,3.0,1578.0
+a3b11480-a135-11e9-9cda-0a87ae2ba916,Laramie Ave & Kinzie St,3.0,1578.0
+a3b0d6ec-a135-11e9-9cda-0a87ae2ba916,Clark St & Jarvis Ave,3.0,1578.0
+a3b46866-a135-11e9-9cda-0a87ae2ba916,Rhodes Ave & 71st St,3.0,1578.0
+a3ac4a7c-a135-11e9-9cda-0a87ae2ba916,Stony Island Ave & 71st St,3.0,1578.0
+a3ac4024-a135-11e9-9cda-0a87ae2ba916,Sheridan Rd & Greenleaf Ave,3.0,1578.0
+a3a62fc9-a135-11e9-9cda-0a87ae2ba916,Indiana Ave & 26th St,3.0,1578.0
+a3a7aa0e-a135-11e9-9cda-0a87ae2ba916,Indiana Ave & 40th St,3.0,1578.0
+a3a6e866-a135-11e9-9cda-0a87ae2ba916,Rush St & Superior St,3.0,1578.0
+a3b12dfb-a135-11e9-9cda-0a87ae2ba916,Pulaski Rd & Congress Pkwy,3.0,1578.0
+1871991855517771832,Western Ave & 79th St,3.0,1578.0
+a3addda0-a135-11e9-9cda-0a87ae2ba916,Kedzie Ave & 24th St,3.0,1578.0
+1872721624592814362,Lockwood Ave & Wrightwood Ave,3.0,1578.0
+a3a42fa7-a135-11e9-9cda-0a87ae2ba916,LaSalle St & Adams St,3.0,1578.0
+a3b1cf80-a135-11e9-9cda-0a87ae2ba916,Laramie Ave & Gladys Ave,3.0,1578.0
+2239011021643536028,Obama Presidential Center,3.0,1578.0
+2155618682032192194,Milwaukee Ave & Diversey Ave,3.0,1578.0
+0f9b826b-8885-4c25-96fd-9e2c2074c34e,Western Ave & 104th St,3.0,1578.0
+759171ce-f355-4740-948d-e14bb8f7dc0e,Avenue O & 134th St,3.0,1578.0
+1879442377117973296,Dan Ryan Woods & 83rd St,3.0,1578.0
+2259048934419256702,California Ave & Schubert Ave,3.0,1578.0
+a3a9acc5-a135-11e9-9cda-0a87ae2ba916,California Ave & North Ave,3.0,1578.0
+2080586734933671976,Avers Ave & Foster Ave,3.0,1578.0
+a3add365-a135-11e9-9cda-0a87ae2ba916,Kedzie Ave & 21st St,3.0,1578.0
+0eeb6baf-c653-4a1a-af17-99f686116b89,Lawndale Ave & 111th St,3.0,1578.0
+a3aca268-a135-11e9-9cda-0a87ae2ba916,Sacramento Blvd & Franklin Blvd,3.0,1578.0
+2047210456672276856,Archer Ave & Wentworth Ave,3.0,1578.0
+1988470939730348720,Ewing Ave & 97th St,3.0,1578.0
+a3aa7897-a135-11e9-9cda-0a87ae2ba916,Elston Ave & Wabansia Ave,3.0,1578.0
+1936565171921396140,Sacramento Ave & Pratt Blvd,3.0,1578.0
+1963650659022207484,State St & 45th St,3.0,1578.0
+a3ad42c3-a135-11e9-9cda-0a87ae2ba916,Halsted St & 47th Pl,3.0,1578.0
+2155141472647710942,Dearborn St & Washington St,3.0,1578.0
+a3b43478-a135-11e9-9cda-0a87ae2ba916,Latrobe Ave & Chicago Ave,3.0,1578.0
+2155619628908394686,Sawyer Ave & Fullerton Ave,3.0,1578.0
+2112108504264821720,Richmond St & Bloomingdale Ave,3.0,1578.0
+a3a547b8-a135-11e9-9cda-0a87ae2ba916,63rd St Beach,3.0,1578.0
+a3a37e26-a135-11e9-9cda-0a87ae2ba916,State St & Harrison St,3.0,1578.0
+1879439147302566804,Columbus Ave & 79th St,3.0,1578.0
+56eccb5b-f4d7-43c5-b554-a6a0a7585e5e,Avenue O & 118th St,3.0,1578.0
+b8c74f86-2873-4818-88ac-81d9ae374add,Fort Dearborn Dr & 31st St*,3.0,1578.0
+7c56e4d5-92ee-4129-9a3a-d2ce89eab31d,Burnham Greenway & 112th St,3.0,1578.0
+8759a858-d7eb-4382-b38f-2223c3f9e25d,Big Marsh Park,3.0,1578.0
+a3ad09b2-a135-11e9-9cda-0a87ae2ba916,South Shore Dr & 74th St,3.0,1578.0
+a3ace51b-a135-11e9-9cda-0a87ae2ba916,Perry Ave & 69th St,3.0,1578.0
+2150297963654969438,Kenwood Ave & 57th St,3.0,1578.0
+a3a795d7-a135-11e9-9cda-0a87ae2ba916,Michigan Ave & Madison St,3.0,1578.0
+a3ac213b-a135-11e9-9cda-0a87ae2ba916,California Ave & 21st St,3.0,1578.0
+a3acb6f3-a135-11e9-9cda-0a87ae2ba916,Western Ave & Monroe St,3.0,1578.0
+a3a4203a-a135-11e9-9cda-0a87ae2ba916,Dearborn St & Adams St 1,3.0,1578.0
+a3a80009-a135-11e9-9cda-0a87ae2ba916,Wells St & 19th St,3.0,1578.0
+a3af624c-a135-11e9-9cda-0a87ae2ba916,Budlong Woods Library,3.0,1578.0
+a3b0f5c9-a135-11e9-9cda-0a87ae2ba916,Austin Blvd & Chicago Ave,3.0,1578.0
+2111730464161852178,Elston Ave & George St,3.0,1578.0
+1969204473221170122,Lavergne Ave & Lawrence Ave,3.0,1578.0
+1945195574597886460,Kedzie Ave & 57th St,3.0,1578.0
+a3b10f66-a135-11e9-9cda-0a87ae2ba916,Cicero Ave & Lake St,3.0,1578.0
+a3b4590f-a135-11e9-9cda-0a87ae2ba916,Stewart Ave & 63rd St,3.0,1578.0
+1933956482619414962,Kolin Ave & 26th St,3.0,1578.0
+a60781db-2bec-4a15-a4a2-363297aefcec,Halsted St & 73rd St,3.0,1578.0
+1861593053874186306,Artesian Ave & 71st St,3.0,1578.0
+a3a3bc53-a135-11e9-9cda-0a87ae2ba916,Wacker Dr & Washington St,3.0,1578.0
+2289849737643835424,Humboldt Park Fieldhouse,3.0,1578.0
+a3af9064-a135-11e9-9cda-0a87ae2ba916,Manor Ave & Leland Ave,3.0,1578.0
+a3b2a4ca-a135-11e9-9cda-0a87ae2ba916,Ellis Ave & 83rd St,3.0,1578.0
+1863878044896486356,Kilpatrick Ave & Grand Ave,3.0,1578.0
+a3aaa68b-a135-11e9-9cda-0a87ae2ba916,Sheridan Rd & Lawrence Ave,3.0,1578.0
+a3a513e9-a135-11e9-9cda-0a87ae2ba916,Clinton St & Washington Blvd,3.0,1578.0
+a3ac88db-a135-11e9-9cda-0a87ae2ba916,Wood St & 35th St,3.0,1578.0
+a3acea44-a135-11e9-9cda-0a87ae2ba916,Calumet Ave & 71st St,3.0,1578.0
+a5a5cb39-a6ee-45bc-96a0-6455ae111bad,East End Ave & 87th St,3.0,1578.0
+1871992980799203880,Mozart St & 79th St,3.0,1578.0
+2113983149663334938,Broadway & Sunnyside Ave,3.0,1578.0
+2118772560060283098,Wells St & Madison St,3.0,1578.0
+a3ac2b9c-a135-11e9-9cda-0a87ae2ba916,Ashland Ave & Chicago Ave,3.0,1578.0
+a3a4fec3-a135-11e9-9cda-0a87ae2ba916,Racine Ave & Fullerton Ave,3.0,1578.0
+cec28069-2a36-48e1-bcec-2364b44834c4,Stewart Ave & 83rd St,3.0,1578.0
+a3acdae2-a135-11e9-9cda-0a87ae2ba916,Wentworth Ave & 63rd St,3.0,1578.0
+d6456ded-180b-4d6e-b020-3aa80bce5c2c,Green St & 86th St,3.0,1578.0
+a3b2905a-a135-11e9-9cda-0a87ae2ba916,Exchange Ave & 79th St,3.0,1578.0
+a3b3915a-a135-11e9-9cda-0a87ae2ba916,Malcolm X College,3.0,1578.0
+2134709725966754810,Franklin St & Madison St,3.0,1578.0
+a3b1eaa7-a135-11e9-9cda-0a87ae2ba916,Morgan St & Pershing Rd,3.0,1578.0
+2059001119848706206,Karlov Ave & Fillmore St,3.0,1577.0
+1978529864027224986,Narragansett Ave & Montrose Ave,3.0,1576.0
+1984042930424753006,Steelworkers Park,3.0,1575.0
+a3ac3b03-a135-11e9-9cda-0a87ae2ba916,Clark St & Touhy Ave,3.0,1551.0
+1969221526359528022,Milwaukee Ave & Ainslie St,3.0,1518.0
+a3ad523f-a135-11e9-9cda-0a87ae2ba916,Canal St & Taylor St,3.0,1497.0
+a3aabfe3-a135-11e9-9cda-0a87ae2ba916,Ellis Ave & 58th St,3.0,1494.0
+2102842761542543614,Wells St & Washington St,3.0,1481.0
+2131402959429978700,Paulina St & Cortland St,3.0,1458.0
+2186726165999504510,Sheffield Ave & School St,3.0,1454.0
+2119634701066248836,Halsted St & Belden St,3.0,1454.0
+a3acacbc-a135-11e9-9cda-0a87ae2ba916,Kedzie Ave & Lake St,3.0,1441.0
+a3aa0699-a135-11e9-9cda-0a87ae2ba916,Broadway & Wilson Ave,3.0,1437.0
+a3ae923d-a135-11e9-9cda-0a87ae2ba916,Clark St & Schreiber Ave,3.0,1430.0
+2116968075735593618,Wood St & Walnut St,3.0,1402.0
+2136953562065386088,Western Ave & Berteau Ave,3.0,1388.0
+2155894851718356542,Sacramento Ave & Linden Pl,3.0,1383.0
+a3b39bb0-a135-11e9-9cda-0a87ae2ba916,Fairbanks St & Superior St,3.0,1365.0
+2137697298090635320,Lincoln Ave & Balmoral Ave,3.0,1358.0
+1861996658372408268,Kostner Ave & Wrightwood Ave,3.0,1357.0
+a3b424f6-a135-11e9-9cda-0a87ae2ba916,Lakefront Trail & Wilson Ave,3.0,1353.0
+a3aa017e-a135-11e9-9cda-0a87ae2ba916,Southport Ave & Clark St,3.0,1339.0
+2126182171734508022,Leavitt St & Augusta Blvd,3.0,1325.0
+a3a6d884-a135-11e9-9cda-0a87ae2ba916,Milwaukee Ave & Wabansia Ave,3.0,1290.0
+2292904104318641784,Princeton Ave & Cermak Rd,3.0,1258.0
+a3b4a579-a135-11e9-9cda-0a87ae2ba916,Leavitt St & Belmont Ave,3.0,1244.0
+a3a6f7a5-a135-11e9-9cda-0a87ae2ba916,Franklin St & Lake St,3.0,1236.0
+2126942354115684484,Halsted St & Fulton St,3.0,1228.0
+a3a88a6d-a135-11e9-9cda-0a87ae2ba916,Ashland Ave & Belle Plaine Ave,3.0,1205.0
+2220052515863650030,Lakewood Ave & Addison St,3.0,1179.0
+2259049268132255490,Humboldt Park Allstate Field,3.0,1171.0
+1862806445904101456,Michigan Ave & 9th St,3.0,1109.0
+a3acb1de-a135-11e9-9cda-0a87ae2ba916,California Ave & Lake St,3.0,1092.0
+a3a5af44-a135-11e9-9cda-0a87ae2ba916,Ogden Ave & Congress Pkwy,3.0,1078.0
+2168166459511991810,Canal St & Lake St,3.0,1078.0
+1931403472863201974,Lawler Ave & North Ave,3.0,1075.0
+a3a7b936-a135-11e9-9cda-0a87ae2ba916,Prairie Ave & Garfield Blvd,3.0,1001.0
+a3b486f2-a135-11e9-9cda-0a87ae2ba916,Leavitt St & Division St,3.0,999.0
+a3a7af11-a135-11e9-9cda-0a87ae2ba916,Halsted St & 18th St,3.0,994.0
+2126938673328711742,Halsted St & Lake St,3.0,978.0
+2132864313425115444,Clark St & Fletcher St,3.0,937.0
+a3adb48a-a135-11e9-9cda-0a87ae2ba916,Kedzie Ave & Harrison St,3.0,931.0
+a3a4499f-a135-11e9-9cda-0a87ae2ba916,Michigan Ave & Ida B Wells Dr,3.0,930.0
+a3b0fae6-a135-11e9-9cda-0a87ae2ba916,Glenwood Ave & Touhy Ave,3.0,923.0
+a3a639f5-a135-11e9-9cda-0a87ae2ba916,Calumet Ave & 33rd St,3.0,917.0
+a3a59ec3-a135-11e9-9cda-0a87ae2ba916,Ashland Ave & Lake St,3.0,894.0
+a3a93622-a135-11e9-9cda-0a87ae2ba916,Greenwood Ave & 47th St,3.0,892.0
+a3a5428e-a135-11e9-9cda-0a87ae2ba916,Orleans St & Merchandise Mart Plaza,3.0,891.0
+a3a85eda-a135-11e9-9cda-0a87ae2ba916,Wolcott (Ravenswood) Ave & Montrose Ave,3.0,888.0
+a3a866a5-a135-11e9-9cda-0a87ae2ba916,Western Ave & Leland Ave,3.0,865.0
+a3a4ef26-a135-11e9-9cda-0a87ae2ba916,Milwaukee Ave & Grand Ave,3.0,859.0
+a3a4d069-a135-11e9-9cda-0a87ae2ba916,Canal St & Jackson Blvd,3.0,819.0
+a3acc133-a135-11e9-9cda-0a87ae2ba916,Paulina St & Flournoy St,3.0,815.0
+a3a4a71e-a135-11e9-9cda-0a87ae2ba916,Clinton St & Lake St,3.0,804.0
+94788869-1849-43f6-99e1-2eacbc3fab03,Morgan St & Lake St,3.0,800.0
+2133966036055659104,Carpenter St & Fulton St,3.0,725.0
+2259052081335834494,Glenwood Ave & Ardmore Ave,3.0,679.0
+2129649962298110134,Western Ave & Lyndale St,3.0,674.0
+a3a9df3a-a135-11e9-9cda-0a87ae2ba916,Franklin St & Adams St ,3.0,640.0
+a3ade2c3-a135-11e9-9cda-0a87ae2ba916,California Ave & 23rd Pl,3.0,625.0
+2257578480325612228,Glenwood Ave & Foster Ave,3.0,604.0
+2289939741592814294,Rockwell St & Hirsch St,3.0,594.0
+a3a5eb69-a135-11e9-9cda-0a87ae2ba916,Kingsbury St & Kinzie St 1,3.0,587.0
+a3a6fcac-a135-11e9-9cda-0a87ae2ba916,Clark St & Grace St,3.0,578.0
+a3a96aca-a135-11e9-9cda-0a87ae2ba916,Halsted St & 37th St,3.0,507.0
+a3af1767-a135-11e9-9cda-0a87ae2ba916,Broadway & Granville Ave,3.0,446.0
+a3aa2abb-a135-11e9-9cda-0a87ae2ba916,Broadway & Barry Ave,3.0,446.0
+a3b0bd42-a135-11e9-9cda-0a87ae2ba916,Albany Ave & Bloomingdale Ave,3.0,400.0
+a3a53d70-a135-11e9-9cda-0a87ae2ba916,McClurg Ct & Ohio St,3.0,361.0
+1850866657089146912,Blackstone Ave & 59th St,3.0,272.0
+a3a817dc-a135-11e9-9cda-0a87ae2ba916,Clifton Ave & Armitage Ave,3.0,195.0
+2111748084869249170,Kedzie Ave & George St,3.0,161.0
+a3ac1607-a135-11e9-9cda-0a87ae2ba916,Ada St & Washington Blvd,3.0,138.0
+a3b3820c-a135-11e9-9cda-0a87ae2ba916,LaSalle Dr & Huron St,3.0,134.0
+2122108427592833732,Clark St & Arlington Pl,3.0,116.0
+a3a3b731-a135-11e9-9cda-0a87ae2ba916,Honore St & Division St,3.0,101.0
+a3a53324-a135-11e9-9cda-0a87ae2ba916,Field Museum,3.0,98.0
+a3a8855c-a135-11e9-9cda-0a87ae2ba916,Clarendon Ave & Junior Ter,3.0,43.0
+a3a3d1b8-a135-11e9-9cda-0a87ae2ba916,May St & Taylor St,3.0,42.0
+1961473975097987236,Meade Ave & Addison St,3.0,11.0
+a3a5e353-a135-11e9-9cda-0a87ae2ba916,Wentworth Ave & 24th St,2.0,1577.0
+2137323583098022140,Western Ave & Gunnison St,2.0,1539.0
+a3adaf6b-a135-11e9-9cda-0a87ae2ba916,Clark St & Lunt Ave,2.0,1520.0
+2130026180535114202,Milwaukee Ave & Armitage Ave,2.0,1509.0
+2131429867387521772,Damen Ave & Wabansia Ave,2.0,1468.0
+a3ab86b6-a135-11e9-9cda-0a87ae2ba916,Wolcott Ave & Polk St,2.0,1461.0
+2103610248112881712,Milwaukee Ave & Fullerton Ave,2.0,1435.0
+a3a58ee0-a135-11e9-9cda-0a87ae2ba916,Western Ave & Winnebago Ave,2.0,1323.0
+a3a710c5-a135-11e9-9cda-0a87ae2ba916,Canal St & Harrison St,2.0,1301.0
+a3b45e26-a135-11e9-9cda-0a87ae2ba916,Eggleston Ave & 69th St,2.0,1218.0
+2113985612794702690,Lock St & 31st St,2.0,1139.0
+2129546026429261924,Sacramento Ave & Lyndale St,2.0,1104.0
+a3ad7636-a135-11e9-9cda-0a87ae2ba916,MLK Jr Dr & 56th St,2.0,1088.0
+2129546812406551546,Racine Ave & Broadway,2.0,1029.0
+a3ad5764-a135-11e9-9cda-0a87ae2ba916,Calumet Ave & 51st St,2.0,994.0
+a3b4728f-a135-11e9-9cda-0a87ae2ba916,Racine Ave & Washington Blvd,2.0,941.0
+1929537544978749446,Fairfield Ave & Pratt Blvd,2.0,911.0
+2132491172992070588,Paulina St & Adams St,2.0,896.0
+a3a9d00a-a135-11e9-9cda-0a87ae2ba916,LaSalle St & Jackson Blvd,2.0,870.0
+a3b23785-a135-11e9-9cda-0a87ae2ba916,Ashland Ave & 63rd St,2.0,869.0
+a3a45e3b-a135-11e9-9cda-0a87ae2ba916,Dearborn St & Madison St,2.0,844.0
+a3a59915-a135-11e9-9cda-0a87ae2ba916,Sedgwick St & North Ave,2.0,801.0
+1929121887488481484,Major Ave & Addison St,2.0,796.0
+a3adaa52-a135-11e9-9cda-0a87ae2ba916,Eberhart Ave & 61st St,2.0,772.0
+ee925757-31ce-41ad-9bb7-73b1bb363616,Yates Ave & 95th St,2.0,771.0
+a3a93b6d-a135-11e9-9cda-0a87ae2ba916,Winthrop Ave & Lawrence Ave,2.0,770.0
+a3a7775b-a135-11e9-9cda-0a87ae2ba916,Canal St & Monroe St,2.0,763.0
+2170720668030248368,Milwaukee Ave & Wolfram St,2.0,749.0
+a3a60f7e-a135-11e9-9cda-0a87ae2ba916,Clark St & Lincoln Ave,2.0,738.0
+a3a965b2-a135-11e9-9cda-0a87ae2ba916,Hermitage Ave & Polk St,2.0,693.0
+2181157653719738134,Clinton St & Washington Blvd 2,2.0,692.0
+a3a4a202-a135-11e9-9cda-0a87ae2ba916,McCormick Place,2.0,684.0
+a3a87b3f-a135-11e9-9cda-0a87ae2ba916,Lincoln Ave & Sunnyside Ave,2.0,665.0
+a3ade7de-a135-11e9-9cda-0a87ae2ba916,Millard Ave & 26th St,2.0,664.0
+a3a5fb0d-a135-11e9-9cda-0a87ae2ba916,Racine Ave & 13th St,2.0,637.0
+a3a405a1-a135-11e9-9cda-0a87ae2ba916,Racine Ave & Congress Pkwy,2.0,547.0
+a3a5d3bb-a135-11e9-9cda-0a87ae2ba916,Blue Island Ave & 18th St,2.0,540.0
+a3a945c0-a135-11e9-9cda-0a87ae2ba916,Indiana Ave & Roosevelt Rd,2.0,536.0
+a3a7e19b-a135-11e9-9cda-0a87ae2ba916,Wells St & Hubbard St,2.0,503.0
+a3aa9c65-a135-11e9-9cda-0a87ae2ba916,Wabash Ave & 9th St,2.0,440.0
+a3a701b8-a135-11e9-9cda-0a87ae2ba916,Ashland Ave & Wrightwood Ave,2.0,400.0
+a3a434ce-a135-11e9-9cda-0a87ae2ba916,Federal St & Polk St,2.0,399.0
+1867227665093179888,Kenneth Ave & Lawrence Ave,2.0,397.0
+a3a52df5-a135-11e9-9cda-0a87ae2ba916,Desplaines St & Randolph St,2.0,383.0
+1943244109954931024,Western Ave & 43rd St,2.0,362.0
+1859027847673133268,Monticello Ave & Lawrence Ave,2.0,353.0
+a3a87631-a135-11e9-9cda-0a87ae2ba916,Damen Ave & Leland Ave,2.0,311.0
+a3a79fdc-a135-11e9-9cda-0a87ae2ba916,Wabash Ave & Grand Ave,2.0,297.0
+a3aaa17b-a135-11e9-9cda-0a87ae2ba916,Kimbark Ave & 53rd St,2.0,289.0
+2075366191969569494,Pine Grove Ave & Irving Park Rd,2.0,240.0
+a3b419d9-a135-11e9-9cda-0a87ae2ba916,Wood St & Chicago Ave,2.0,228.0
+2237899334645272536,Ravenswood Ave & Grace St,2.0,225.0
+a3b024aa-a135-11e9-9cda-0a87ae2ba916,Spaulding Ave & Armitage Ave,2.0,183.0
+a3af52bc-a135-11e9-9cda-0a87ae2ba916,Marine Dr & Ainslie St,2.0,180.0
+a3a5bf01-a135-11e9-9cda-0a87ae2ba916,Rush St & Hubbard St,2.0,171.0
+2134710117969748266,St Clair St & Ohio St,2.0,161.0
+a3aa59bb-a135-11e9-9cda-0a87ae2ba916,Leavitt St & Armitage Ave,2.0,139.0
+2129649769571455176,Broadway & Cuyler Ave,2.0,138.0
+a3a3888b-a135-11e9-9cda-0a87ae2ba916,Field Blvd & South Water St,2.0,131.0
+a3a60a65-a135-11e9-9cda-0a87ae2ba916,Dearborn Pkwy & Delaware Pl,2.0,129.0
+2202276889568630568,Kilpatrick Ave & Parker Ave,2.0,114.0
+1775509322900183222,Elizabeth St & Randolph St,2.0,111.0
+2123427844802601334,Sangamon St & Adams St,2.0,105.0
+a3ad13e4-a135-11e9-9cda-0a87ae2ba916,Shields Ave & 28th Pl,2.0,104.0
+2149950859971400242,Larrabee St & Kingsbury St 2,2.0,98.0
+90011328-f7bd-4b7b-8f95-8204a0b50f27,Wells St & Institute Pl,2.0,85.0
+a3aa4a58-a135-11e9-9cda-0a87ae2ba916,Sheridan Rd & Buena Ave,2.0,80.0
+a3aa10ca-a135-11e9-9cda-0a87ae2ba916,Broadway & Argyle St,2.0,68.0
+a3af40f1-a135-11e9-9cda-0a87ae2ba916,Winchester (Ravenswood) Ave & Balmoral Ave,2.0,67.0
+2121736790630324894,Hudson Ave & Armitage Ave,2.0,61.0
+2154766968679369322,Dearborn St & Adams St 2,2.0,61.0
+2078379617704292706,Milwaukee Ave & The 606,2.0,58.0
+a3a40ad8-a135-11e9-9cda-0a87ae2ba916,State St & Van Buren St,2.0,56.0
+a3a58495-a135-11e9-9cda-0a87ae2ba916,Sheffield Ave & Waveland Ave,2.0,47.0
+a3afd7ab-a135-11e9-9cda-0a87ae2ba916,Talman Ave & Addison St,2.0,41.0
+2119635270602279048,Seminary Ave & Belden Ave,2.0,21.0
+a3a56075-a135-11e9-9cda-0a87ae2ba916,Desplaines St & Jackson Blvd,2.0,16.0
+a3a523a6-a135-11e9-9cda-0a87ae2ba916,Clark St & Armitage Ave,2.0,10.0
+2155895081860557422,Spaulding Ave & Milwaukee Ave,2.0,2.0
+2072426969175128454,Ave L & 114th,2.0,2.0
+a3a62566-a135-11e9-9cda-0a87ae2ba916,Mies van der Rohe Way & Chestnut St,1.0,843.0
+a3aa7373-a135-11e9-9cda-0a87ae2ba916,Ravenswood Ave & Berteau Ave,1.0,694.0
+1850868044363584392,University Ave & 59th St,1.0,693.0
+a3ac7444-a135-11e9-9cda-0a87ae2ba916,North Branch St & Haines St,1.0,671.0
+a3ac7978-a135-11e9-9cda-0a87ae2ba916,Loomis St & Archer Ave,1.0,664.0
+a3b42a3e-a135-11e9-9cda-0a87ae2ba916,Bernard St & Elston Ave,1.0,662.0
+1799277526470631980,Lincoln Ave & Byron St,1.0,657.0
+a3aa7db3-a135-11e9-9cda-0a87ae2ba916,Damen Ave & Sunnyside Ave,1.0,648.0
+a3a9da3b-a135-11e9-9cda-0a87ae2ba916,Wood St & Hubbard St,1.0,636.0
+a3a37378-a135-11e9-9cda-0a87ae2ba916,Shedd Aquarium,1.0,612.0
+2204154850493840624,California Ave & Winona St,1.0,609.0
+a3aaf2ac-a135-11e9-9cda-0a87ae2ba916,Calumet Ave & 18th St,1.0,582.0
+a3ad4d1b-a135-11e9-9cda-0a87ae2ba916,Woodlawn Ave & Lake Park Ave,1.0,543.0
+2117289274864824946,The Salt Shed,1.0,534.0
+a3a9c0f6-a135-11e9-9cda-0a87ae2ba916,Morgan St & 31st St,1.0,530.0
+2270318543790283704,Broadway & Glenlake Ave  ,1.0,518.0
+a3a9f76a-a135-11e9-9cda-0a87ae2ba916,Kedzie Ave & Palmer Ct,1.0,468.0
+a3a40088-a135-11e9-9cda-0a87ae2ba916,Franklin St & Chicago Ave,1.0,410.0
+a3aff616-a135-11e9-9cda-0a87ae2ba916,Kimball Ave & Belmont Ave,1.0,396.0
+a3a97a01-a135-11e9-9cda-0a87ae2ba916,Cottage Grove Ave & Oakwood Blvd,1.0,389.0
+a3a53843-a135-11e9-9cda-0a87ae2ba916,LaSalle St & Calhoun Pl ,1.0,356.0
+a3a9a24f-a135-11e9-9cda-0a87ae2ba916,Racine Ave & 15th St,1.0,351.0
+a3adc925-a135-11e9-9cda-0a87ae2ba916,Washtenaw Ave & Ogden Ave,1.0,330.0
+2100635943484261050,Damen Ave & Pierce Ave,1.0,307.0
+1984470891045347604,Lawndale Ave & 59th St,1.0,247.0
+2217128383470699128,Museum Campus Metra Station,1.0,241.0
+a3ad1e12-a135-11e9-9cda-0a87ae2ba916,Wentworth Ave & 33rd St,1.0,231.0
+2183340497449435640,St Louis Ave & Armitage Ave,1.0,228.0
+a3ad8aa3-a135-11e9-9cda-0a87ae2ba916,Harper Ave & 59th St,1.0,225.0
+a3a4cb42-a135-11e9-9cda-0a87ae2ba916,Kingsbury St & Erie St,1.0,198.0
+2243491579914199404,DuSable Lake Shore Dr & Balbo Dr,1.0,189.0
+2139215142468313110,Malden St & Wilson Ave,1.0,183.0
+2127670914437391286,Kedzie Ave & Armitage Ave,1.0,158.0
+a3a5700b-a135-11e9-9cda-0a87ae2ba916,Wells St & Ohio St,1.0,132.0
+a3ab9119-a135-11e9-9cda-0a87ae2ba916,Ravenswood Ave & Lawrence Ave,1.0,130.0
+a3a453fa-a135-11e9-9cda-0a87ae2ba916,State St & Kinzie St,1.0,122.0
+a3ae82e0-a135-11e9-9cda-0a87ae2ba916,Warren Park West,1.0,118.0
+a3a62aad-a135-11e9-9cda-0a87ae2ba916,Loomis St & Jackson Blvd,1.0,110.0
+a3a9f256-a135-11e9-9cda-0a87ae2ba916,Wells St & Concord Ln,1.0,89.0
+a3af6c2f-a135-11e9-9cda-0a87ae2ba916,St. Louis Ave & Balmoral Ave,1.0,72.0
+a3a46e71-a135-11e9-9cda-0a87ae2ba916,Michigan Ave & Lake St,1.0,43.0
+a3aa692e-a135-11e9-9cda-0a87ae2ba916,Clarendon Ave & Gordon Ter,1.0,40.0
+59019cbc-47d4-4743-afb2-e71e9767df0c,Clyde Ave & 87th St,1.0,30.0
+a3a4c618-a135-11e9-9cda-0a87ae2ba916,Jefferson St & Monroe St,1.0,30.0
+2246085102741633664,Noyes CTA,1.0,26.0
+a3a46896-a135-11e9-9cda-0a87ae2ba916,Wells St & Randolph St,1.0,25.0
+2212612309299256224,Cottage Grove Ave & 107th St,1.0,19.0
+2148085923136363046,Harper Ave & 55th St,1.0,16.0
+1943240055911940522,Damen Ave & 77th St,1.0,5.0
+1934290131858180982,Kedzie Ave & 48th Pl,1.0,4.0
+a3a9e44a-a135-11e9-9cda-0a87ae2ba916,Franklin St & Monroe St,1.0,2.0
+a3b27bcf-a135-11e9-9cda-0a87ae2ba916,Greenwood Ave & 79th St,1.0,1.0
+1968516035938026380,Wabash Ave & 59th St,1.0,1.0
+a3afc858-a135-11e9-9cda-0a87ae2ba916,Pulaski Rd & Eddy St,1.0,1.0
+1927347094828755902,Lexington St & California Ave,1.0,1.0
+a3ada002-a135-11e9-9cda-0a87ae2ba916,Cottage Grove Ave & 67th St,1.0,1.0
+a3af9f99-a135-11e9-9cda-0a87ae2ba916,Albany Ave & Montrose Ave,1.0,1.0
+1932088872431302840,Pine Ave & Division St,1.0,1.0
+2145477325643916168,Oakley Ave & Lyndale St,1.0,1.0
+1991481183241069158,Michigan Ave & 113th St,1.0,1.0

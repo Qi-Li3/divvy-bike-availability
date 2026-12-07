@@ -1,0 +1,48 @@
+# Credentials and secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+credentials*.json
+*service-account*.json
+*-sa-key*.json
+application_default_credentials.json
+
+# Claude Code local settings and local MCP configuration
+# (the project-scoped .mcp.json only references ${MONGODB_READONLY_URI} and is tracked)
+.claude/settings.local.json
+CLAUDE.local.md
+.mcp.local.json
+mcp/claude_desktop_config.json
+mcp/.mcp.json
+mcp/*.local.json
+
+# Local datasets (no raw Divvy data in git; local_data is a symlink to /tmp/divvy_project_data)
+data/
+local_data
+local_data/
+*.parquet
+*.zip
+trips.csv
+*-divvy-tripdata.csv
+
+# Temporary files
+tmp/
+*.tmp
+*.swp
+*~
+*.log
+.DS_Store
+
+# Python
+__pycache__/
+.pytest_cache/
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# Preliminary presentation drafts
+presentation/*_DRAFT.pdf
+presentation/*_DRAFT.pptx
