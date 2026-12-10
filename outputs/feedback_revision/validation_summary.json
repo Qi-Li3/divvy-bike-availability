@@ -1,0 +1,677 @@
+{
+  "generated_at_utc": "2026-12-10T05:59:58.457124+00:00",
+  "checks_total": 57,
+  "checks_passed": 57,
+  "checks_failed": [],
+  "all_checks_passed": true,
+  "checks": [
+    {
+      "check": "original_silver_record_count",
+      "passed": true,
+      "expected": 3290130,
+      "actual": 3290130,
+      "detail": null
+    },
+    {
+      "check": "original_silver_snapshot_count",
+      "passed": true,
+      "expected": 1578,
+      "actual": 1578,
+      "detail": null
+    },
+    {
+      "check": "historical_trip_count",
+      "passed": true,
+      "expected": {
+        "rows": 6171721,
+        "unique_ride_ids": 6171721
+      },
+      "actual": {
+        "rows": 6171721,
+        "unique_ride_ids": 6171721
+      },
+      "detail": null
+    },
+    {
+      "check": "dec06_dec07_metadata_identical",
+      "passed": true,
+      "expected": true,
+      "actual": true,
+      "detail": "Justifies using 2026-12-07 metadata for all original Silver snapshots."
+    },
+    {
+      "check": "dec07_coded_operational_locations",
+      "passed": true,
+      "expected": 1184,
+      "actual": 1184,
+      "detail": null
+    },
+    {
+      "check": "dec07_station_ids_match_silver",
+      "passed": true,
+      "expected": 2085,
+      "actual": {
+        "dec07": 2085,
+        "silver": 2085,
+        "symmetric_difference": 0
+      },
+      "detail": null
+    },
+    {
+      "check": "coded_locations_with_capacity_le_2_dec07",
+      "passed": true,
+      "expected": "reported",
+      "actual": 0,
+      "detail": "Informational: tiny racks are excluded by the explicit capacity > 2 filter regardless."
+    },
+    {
+      "check": "threshold_reproduction_fixed_le_2",
+      "passed": true,
+      "expected": {
+        "valid_obs": 1787782,
+        "shortage_obs": 474032,
+        "stations_100pct": 156,
+        "top20_overlap": 20
+      },
+      "actual": {
+        "valid_obs": 1787782,
+        "shortage_obs": 474032,
+        "stations_100pct": 156,
+        "top20_overlap": 20
+      },
+      "detail": null
+    },
+    {
+      "check": "threshold_reproduction_relative_10pct",
+      "passed": true,
+      "expected": {
+        "valid_obs": 1787782,
+        "shortage_obs": 253774,
+        "stations_100pct": 55,
+        "top20_overlap": 16
+      },
+      "actual": {
+        "valid_obs": 1787782,
+        "shortage_obs": 253774,
+        "stations_100pct": 55,
+        "top20_overlap": 16
+      },
+      "detail": null
+    },
+    {
+      "check": "threshold_reproduction_relative_15pct",
+      "passed": true,
+      "expected": {
+        "valid_obs": 1787782,
+        "shortage_obs": 427174,
+        "stations_100pct": 120,
+        "top20_overlap": 20
+      },
+      "actual": {
+        "valid_obs": 1787782,
+        "shortage_obs": 427174,
+        "stations_100pct": 120,
+        "top20_overlap": 20
+      },
+      "detail": null
+    },
+    {
+      "check": "threshold_reproduction_relative_20pct",
+      "passed": true,
+      "expected": {
+        "valid_obs": 1787782,
+        "shortage_obs": 614878,
+        "stations_100pct": 222,
+        "top20_overlap": 18
+      },
+      "actual": {
+        "valid_obs": 1787782,
+        "shortage_obs": 614878,
+        "stations_100pct": 222,
+        "top20_overlap": 18
+      },
+      "detail": null
+    },
+    {
+      "check": "ranked_stations_min10_obs",
+      "passed": true,
+      "expected": 1176,
+      "actual": 1176,
+      "detail": null
+    },
+    {
+      "check": "relative_counts_monotonic_10_15_20",
+      "passed": true,
+      "expected": "rel10 < rel15 < rel20",
+      "actual": [
+        253774,
+        427174,
+        614878
+      ],
+      "detail": null
+    },
+    {
+      "check": "relative_counts_monotonic_per_station",
+      "passed": true,
+      "expected": true,
+      "actual": true,
+      "detail": null
+    },
+    {
+      "check": "fixed_flag_equals_original_shortage_flag",
+      "passed": true,
+      "expected": 0,
+      "actual": 0,
+      "detail": null
+    },
+    {
+      "check": "fixed_rank_reproduces_original_q1_order",
+      "passed": true,
+      "expected": 1176,
+      "actual": {
+        "rows": 1176,
+        "identical_order": true
+      },
+      "detail": null
+    },
+    {
+      "check": "original_hourly_fixed_reproduces_q2",
+      "passed": true,
+      "expected": "24 hours identical to outputs/02_shortage_by_hour.csv",
+      "actual": true,
+      "detail": null
+    },
+    {
+      "check": "independent_pandas_original_threshold_aggregates",
+      "passed": true,
+      "expected": {
+        "valid_obs": 1787782,
+        "fixed_le_2": 474032,
+        "relative_10pct": 253774,
+        "relative_15pct": 427174,
+        "relative_20pct": 614878,
+        "ranked_stations": 1176,
+        "relative_10pct_stations_100pct": 55
+      },
+      "actual": {
+        "valid_obs": 1787782,
+        "fixed_le_2": 474032,
+        "relative_10pct": 253774,
+        "relative_15pct": 427174,
+        "relative_20pct": 614878,
+        "ranked_stations": 1176,
+        "relative_10pct_stations_100pct": 55
+      },
+      "detail": "pyarrow/pandas recomputation from Silver Parquet and the raw Dec 7 metadata JSON (no DuckDB)."
+    },
+    {
+      "check": "independent_pandas_extended_rel10_by_window",
+      "passed": true,
+      "expected": {
+        "window_A_valid_obs": 1874475,
+        "window_A_rel10_obs": 264668,
+        "window_B_valid_obs": 184930,
+        "window_B_rel10_obs": 25529
+      },
+      "actual": {
+        "window_A_valid_obs": 1874475,
+        "window_A_rel10_obs": 264668,
+        "window_B_valid_obs": 184930,
+        "window_B_rel10_obs": 25529
+      },
+      "detail": "pandas recomputation with Python-side ASOF metadata assignment."
+    },
+    {
+      "check": "supplemental_snapshots_reconcile",
+      "passed": true,
+      "expected": {
+        "bronze": 1817,
+        "in_silver": 1578,
+        "processed": 239
+      },
+      "actual": {
+        "bronze": 1817,
+        "in_silver": 1578,
+        "processed": 239,
+        "supplemental_snapshots": 239
+      },
+      "detail": null
+    },
+    {
+      "check": "envelope_timestamps_match_filenames",
+      "passed": true,
+      "expected": 0,
+      "actual": 0,
+      "detail": null
+    },
+    {
+      "check": "supplement_rows_match_envelope_station_records",
+      "passed": true,
+      "expected": 0,
+      "actual": 0,
+      "detail": null
+    },
+    {
+      "check": "local_transform_fidelity_vs_spark_silver",
+      "passed": true,
+      "expected": true,
+      "actual": {
+        "local_transform_rows": 8340,
+        "spark_silver_rows": 8340,
+        "rows_only_in_local_transform": 0,
+        "rows_only_in_spark_silver": 0
+      },
+      "detail": null
+    },
+    {
+      "check": "combined_unique_snapshots",
+      "passed": true,
+      "expected": 1817,
+      "actual": 1817,
+      "detail": null
+    },
+    {
+      "check": "combined_no_duplicate_station_snapshot_pairs",
+      "passed": true,
+      "expected": 0,
+      "actual": {
+        "duckdb": 0,
+        "pandas": 0
+      },
+      "detail": null
+    },
+    {
+      "check": "combined_records_reconcile",
+      "passed": true,
+      "expected": 3788607,
+      "actual": {
+        "duckdb": 3788607,
+        "pandas": 3788607
+      },
+      "detail": null
+    },
+    {
+      "check": "window_snapshot_counts",
+      "passed": true,
+      "expected": {
+        "A": 1655,
+        "B": 162
+      },
+      "actual": {
+        "A": 1655,
+        "B": 162
+      },
+      "detail": null
+    },
+    {
+      "check": "coverage_by_day_reconciles",
+      "passed": true,
+      "expected": {
+        "snapshots": 1817,
+        "silver": 1578
+      },
+      "actual": {
+        "snapshots": 1817,
+        "silver": 1578
+      },
+      "detail": null
+    },
+    {
+      "check": "metadata_match_rate_each_window",
+      "passed": true,
+      "expected": 1.0,
+      "actual": {
+        "A": 1.0,
+        "B": 1.0
+      },
+      "detail": null
+    },
+    {
+      "check": "station_rows_per_snapshot",
+      "passed": true,
+      "expected": {
+        "A": 2085,
+        "B": 2086
+      },
+      "actual": {
+        "A": [
+          2085,
+          2085
+        ],
+        "B": [
+          2086,
+          2086
+        ]
+      },
+      "detail": null
+    },
+    {
+      "check": "no_missing_or_invalid_capacity",
+      "passed": true,
+      "expected": 0,
+      "actual": {
+        "A": [
+          0,
+          0
+        ],
+        "B": [
+          0,
+          0
+        ]
+      },
+      "detail": null
+    },
+    {
+      "check": "row_capacity_equals_assigned_metadata_capacity",
+      "passed": true,
+      "expected": 0,
+      "actual": {
+        "A": 0,
+        "B": 0
+      },
+      "detail": null
+    },
+    {
+      "check": "single_interruption_between_windows",
+      "passed": true,
+      "expected": "1 gap, about 43.8 h",
+      "actual": {
+        "gaps": 1,
+        "hours": 43.800720410000004
+      },
+      "detail": null
+    },
+    {
+      "check": "hourly_aggregates_reconcile_with_totals",
+      "passed": true,
+      "expected": true,
+      "actual": {
+        "original_silver": {
+          "valid_obs": 1787782,
+          "fixed": 474032,
+          "rel10": 253774,
+          "hourly_sums_match": true
+        },
+        "extended_all": {
+          "valid_obs": 2059405,
+          "fixed": 545170,
+          "rel10": 290197,
+          "hourly_sums_match": true
+        },
+        "extended_window_A": {
+          "valid_obs": 1874475,
+          "fixed": 496250,
+          "rel10": 264668,
+          "hourly_sums_match": true
+        },
+        "extended_window_B": {
+          "valid_obs": 184930,
+          "fixed": 48920,
+          "rel10": 25529,
+          "hourly_sums_match": true
+        }
+      },
+      "detail": null
+    },
+    {
+      "check": "matched_windows_use_identical_common_slots",
+      "passed": true,
+      "expected": true,
+      "actual": {
+        "identical_slot_sets": true,
+        "max_one_snapshot_per_slot": true,
+        "common_slots": 110
+      },
+      "detail": null
+    },
+    {
+      "check": "matched_stations_comparable",
+      "passed": true,
+      "expected": true,
+      "actual": {
+        "eligible_stations": 1089,
+        "coverage_threshold": 0.8
+      },
+      "detail": null
+    },
+    {
+      "check": "spearman_scipy_equals_sql_average_rank_pearson",
+      "passed": true,
+      "expected": 0.3858335923300991,
+      "actual": 0.38583359233009906,
+      "detail": null
+    },
+    {
+      "check": "historical_demand_denominators_and_counts",
+      "passed": true,
+      "expected": {
+        "calendar_days": {
+          "weekday": 261,
+          "weekend": 104
+        },
+        "departures": 6171650
+      },
+      "actual": {
+        "calendar_days": {
+          "weekday": 261,
+          "weekend": 104
+        },
+        "departures": 6171650,
+        "avg_matches": true
+      },
+      "detail": null
+    },
+    {
+      "check": "december_2025_demand_denominators_and_counts",
+      "passed": true,
+      "expected": {
+        "calendar_days": {
+          "weekday": 23,
+          "weekend": 8
+        },
+        "departures": 140545
+      },
+      "actual": {
+        "calendar_days": {
+          "weekday": 23,
+          "weekend": 8
+        },
+        "departures": 140545,
+        "avg_matches": true
+      },
+      "detail": null
+    },
+    {
+      "check": "trips_outside_complete_months_reported",
+      "passed": true,
+      "expected": "reported",
+      "actual": 71,
+      "detail": "Trips whose Chicago local start date is outside 2025-10-01..2026-09-30 (boundary dates)."
+    },
+    {
+      "check": "monthly_demand_reconciles",
+      "passed": true,
+      "expected": 6171650,
+      "actual": 6171650,
+      "detail": null
+    },
+    {
+      "check": "map_top20_in_ranking_with_valid_coordinates",
+      "passed": true,
+      "expected": 20,
+      "actual": {
+        "top20": 20,
+        "match_ranking": true,
+        "valid_coordinates": true
+      },
+      "detail": null
+    },
+    {
+      "check": "map_coordinates_match_archived_metadata",
+      "passed": true,
+      "expected": true,
+      "actual": true,
+      "detail": null
+    },
+    {
+      "check": "map_top20_meet_coverage_threshold_each_window",
+      "passed": true,
+      "expected": ">= 0.8 in A and in B",
+      "actual": {
+        "min_a": 0.9564954682779456,
+        "min_b": 0.9444444444444444
+      },
+      "detail": null
+    },
+    {
+      "check": "map_top20_tie_disclosure",
+      "passed": true,
+      "expected": "reported",
+      "actual": {
+        "rate_at_rank_20": 1.0,
+        "eligible_stations_with_that_rate": 32
+      },
+      "detail": null
+    },
+    {
+      "check": "figure_shortage_threshold_comparison.png",
+      "passed": true,
+      "expected": "non-empty, readable",
+      "actual": {
+        "bytes": 143537,
+        "pixels": "1734x745"
+      },
+      "detail": null
+    },
+    {
+      "check": "figure_capacity_relative_top20.png",
+      "passed": true,
+      "expected": "non-empty, readable",
+      "actual": {
+        "bytes": 290400,
+        "pixels": "1598x1213"
+      },
+      "detail": null
+    },
+    {
+      "check": "figure_collection_coverage.png",
+      "passed": true,
+      "expected": "non-empty, readable",
+      "actual": {
+        "bytes": 90208,
+        "pixels": "1830x672"
+      },
+      "detail": null
+    },
+    {
+      "check": "figure_station_shortage_stability.png",
+      "passed": true,
+      "expected": "non-empty, readable",
+      "actual": {
+        "bytes": 134960,
+        "pixels": "1149x1092"
+      },
+      "detail": null
+    },
+    {
+      "check": "figure_hourly_shortage_comparison.png",
+      "passed": true,
+      "expected": "non-empty, readable",
+      "actual": {
+        "bytes": 180848,
+        "pixels": "1830x1157"
+      },
+      "detail": null
+    },
+    {
+      "check": "figure_historical_weekday_weekend_demand.png",
+      "passed": true,
+      "expected": "non-empty, readable",
+      "actual": {
+        "bytes": 132409,
+        "pixels": "1514x825"
+      },
+      "detail": null
+    },
+    {
+      "check": "figure_december_weekday_weekend_demand.png",
+      "passed": true,
+      "expected": "non-empty, readable",
+      "actual": {
+        "bytes": 132528,
+        "pixels": "1514x825"
+      },
+      "detail": null
+    },
+    {
+      "check": "figure_station_shortage_map.png",
+      "passed": true,
+      "expected": "non-empty, readable",
+      "actual": {
+        "bytes": 1381404,
+        "pixels": "2227x1686",
+        "basemap": true,
+        "basemap_note": "15 Esri tiles per layer at zoom 11: World_Light_Gray_Base, World_Light_Gray_Reference",
+        "inset": "9 Top-20 stations in Loop inset",
+        "eligible_stations_tied_at_rank20_rate": 32
+      },
+      "detail": null
+    },
+    {
+      "check": "figure_station_shortage_map.html",
+      "passed": true,
+      "expected": "non-empty, readable",
+      "actual": {
+        "bytes": 473289,
+        "top20_markers": 20,
+        "renderer": "Leaflet 1.9.4 (CDN) + Esri World Light Gray Canvas tiles"
+      },
+      "detail": null
+    },
+    {
+      "check": "all_csv_outputs_nonempty_readable",
+      "passed": true,
+      "expected": true,
+      "actual": {
+        "capacity_relative_station_ranking.csv": true,
+        "collection_coverage_by_day.csv": true,
+        "collection_gaps.csv": true,
+        "december_weekday_weekend_demand.csv": true,
+        "extended_station_ranking.csv": true,
+        "historical_monthly_demand.csv": true,
+        "historical_weekday_weekend_demand.csv": true,
+        "hourly_shortage_comparison.csv": true,
+        "matched_time_snapshots.csv": true,
+        "shortage_threshold_comparison.csv": true,
+        "station_shortage_map_data.csv": true,
+        "station_shortage_stability.csv": true,
+        "window_shortage_comparison.csv": true,
+        "window_station_ranking.csv": true
+      },
+      "detail": null
+    },
+    {
+      "check": "original_artifacts_unchanged_in_git",
+      "passed": true,
+      "expected": "",
+      "actual": "clean",
+      "detail": null
+    },
+    {
+      "check": "run_queries_glob_still_only_q1_q8",
+      "passed": true,
+      "expected": "sql/01..08 only",
+      "actual": [
+        "01_station_shortage_rank.sql",
+        "02_shortage_by_hour.sql",
+        "03_shortage_episodes.sql",
+        "04_trip_demand_by_station_hour.sql",
+        "05_demand_vs_shortage.sql",
+        "06_member_casual_patterns.sql",
+        "07_data_quality.sql",
+        "08_availability_distribution.sql"
+      ],
+      "detail": null
+    }
+  ]
+}

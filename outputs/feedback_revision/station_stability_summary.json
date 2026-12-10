@@ -1,0 +1,634 @@
+{
+  "primary_rule": "bikes_available * 100 <= capacity * 10",
+  "matched_intervals_local": {
+    "A": "2026-12-05 23:00 to 2026-12-06 01:00 America/Chicago (end exclusive)",
+    "B": "2026-12-08 23:00 to 2026-12-09 01:00 America/Chicago (end exclusive)"
+  },
+  "slot_definition": "local (hour, minute); at most one collected snapshot per slot per window (earliest kept)",
+  "possible_slots": 120,
+  "slots_observed_a": 110,
+  "slots_observed_b": 120,
+  "common_slots": 110,
+  "snapshots_dropped_as_second_in_slot": 0,
+  "coverage_threshold_each_window": 0.8,
+  "stations_seen_in_matched_slots": 2087,
+  "exclusions": {
+    "eligible": 1089,
+    "not_coded_in_both_windows": 901,
+    "coverage_below_threshold": 92,
+    "not_in_both_windows": 3,
+    "capacity_changed": 2
+  },
+  "eligible_stations": 1089,
+  "spearman_rho": 0.3858335923300991,
+  "spearman_p_value": 5.6043030608121755e-40,
+  "spearman_from_sql_average_ranks": 0.38583359233009906,
+  "pooled_rel10_rate_a": 0.1493691596667004,
+  "pooled_rel10_rate_b": 0.1433279946050746,
+  "valid_obs_a": 118572,
+  "valid_obs_b": 118630,
+  "station_rate_change_b_minus_a": {
+    "mean": -0.005807550343950362,
+    "median": 0.0,
+    "mean_absolute": 0.15742287716588876,
+    "stations_abs_change_ge_0_5": 169
+  },
+  "stations_zero_rate_both_windows": 806,
+  "stations_with_any_shortage_a": 205,
+  "stations_with_any_shortage_b": 167,
+  "top_k": {
+    "top10": {
+      "overlap": 1,
+      "jaccard": 0.05263157894736842,
+      "ties_at_cutoff_a": {
+        "rate_at_cutoff": 1.0,
+        "stations_with_cutoff_rate": 125,
+        "tied_stations_inside_top_k": 10,
+        "tied_stations_outside_top_k": 115
+      },
+      "ties_at_cutoff_b": {
+        "rate_at_cutoff": 1.0,
+        "stations_with_cutoff_rate": 138,
+        "tied_stations_inside_top_k": 10,
+        "tied_stations_outside_top_k": 128
+      }
+    },
+    "top20": {
+      "overlap": 3,
+      "jaccard": 0.08108108108108109,
+      "ties_at_cutoff_a": {
+        "rate_at_cutoff": 1.0,
+        "stations_with_cutoff_rate": 125,
+        "tied_stations_inside_top_k": 20,
+        "tied_stations_outside_top_k": 105
+      },
+      "ties_at_cutoff_b": {
+        "rate_at_cutoff": 1.0,
+        "stations_with_cutoff_rate": 138,
+        "tied_stations_inside_top_k": 20,
+        "tied_stations_outside_top_k": 118
+      }
+    }
+  },
+  "tie_aware": {
+    "note": "Top-K membership inside a tie group is decided by the secondary tie-breaks (empty rate, average bikes, capacity, station_id), so Top-K overlap understates agreement when many stations tie at 100%. These metrics avoid the arbitrary cut.",
+    "stations_100pct_a": 125,
+    "stations_100pct_b": 138,
+    "stations_100pct_both": 58,
+    "jaccard_100pct_groups": 0.28292682926829266,
+    "share_of_a_100pct_also_100pct_in_b": 0.464
+  },
+  "spearman_excluding_stations_zero_in_both": {
+    "stations": 283,
+    "spearman_rho": -0.27619904827599145,
+    "p_value": 2.382734726702446e-06
+  },
+  "consistently_high_definition": "in the deterministic Top 20 of both matched windows; secondary list: relative shortage rate >= 50% in both matched windows (heuristic cut-off)",
+  "stations_top20_both_windows": [
+    {
+      "station_id": "a3a6f7a5-a135-11e9-9cda-0a87ae2ba916",
+      "station_name": "Franklin St & Lake St",
+      "capacity_a": 40,
+      "rank_a": 2,
+      "rank_b": 2,
+      "rel10_rate_a": 1.0,
+      "rel10_rate_b": 1.0
+    },
+    {
+      "station_id": "1969221526359528022",
+      "station_name": "Milwaukee Ave & Ainslie St",
+      "capacity_a": 19,
+      "rank_a": 7,
+      "rank_b": 15,
+      "rel10_rate_a": 1.0,
+      "rel10_rate_b": 1.0
+    },
+    {
+      "station_id": "2116941558607507816",
+      "station_name": "Peoria St & Kinzie St",
+      "capacity_a": 19,
+      "rank_a": 8,
+      "rank_b": 16,
+      "rel10_rate_a": 1.0,
+      "rel10_rate_b": 1.0
+    }
+  ],
+  "stations_rate_ge_50pct_both_windows": 73,
+  "stations_rate_ge_50pct_both_windows_list": [
+    {
+      "station_id": "1861593053874186306",
+      "station_name": "Artesian Ave & 71st St",
+      "capacity_a": 15,
+      "rel10_rate_a": 1.0,
+      "rel10_rate_b": 1.0
+    },
+    {
+      "station_id": "1879439147302566804",
+      "station_name": "Columbus Ave & 79th St",
+      "capacity_a": 11,
+      "rel10_rate_a": 1.0,
+      "rel10_rate_b": 1.0
+    },
+    {
+      "station_id": "1936565171921396140",
+      "station_name": "Sacramento Ave & Pratt Blvd",
+      "capacity_a": 11,
+      "rel10_rate_a": 1.0,
+      "rel10_rate_b": 1.0
+    },
+    {
+      "station_id": "1945195574597886460",
+      "station_name": "Kedzie Ave & 57th St",
+      "capacity_a": 15,
+      "rel10_rate_a": 1.0,
+      "rel10_rate_b": 1.0
+    },
+    {
+      "station_id": "1958859209051740602",
+      "station_name": "California Ave & Madison St",
+      "capacity_a": 15,
+      "rel10_rate_a": 1.0,
+      "rel10_rate_b": 1.0
+    },
+    {
+      "station_id": "1963672098315411610",
+      "station_name": "Pulaski Rd & 54th St",
+      "capacity_a": 15,
+      "rel10_rate_a": 1.0,
+      "rel10_rate_b": 1.0
+    },
+    {
+      "station_id": "1969221526359528022",
+      "station_name": "Milwaukee Ave & Ainslie St",
+      "capacity_a": 19,
+      "rel10_rate_a": 1.0,
+      "rel10_rate_b": 1.0
+    },
+    {
+      "station_id": "1989675458983138282",
+      "station_name": "Pulaski Rd & Ann Lurie Pl",
+      "capacity_a": 11,
+      "rel10_rate_a": 1.0,
+      "rel10_rate_b": 1.0
+    },
+    {
+      "station_id": "2080586734933671976",
+      "station_name": "Avers Ave & Foster Ave",
+      "capacity_a": 15,
+      "rel10_rate_a": 1.0,
+      "rel10_rate_b": 1.0
+    },
+    {
+      "station_id": "2103281785461334546",
+      "station_name": "Franklin St & Washington St",
+      "capacity_a": 36,
+      "rel10_rate_a": 1.0,
+      "rel10_rate_b": 1.0
+    },
+    {
+      "station_id": "2113983149663334938",
+      "station_name": "Broadway & Sunnyside Ave",
+      "capacity_a": 11,
+      "rel10_rate_a": 1.0,
+      "rel10_rate_b": 1.0
+    },
+    {
+      "station_id": "2116941558607507816",
+      "station_name": "Peoria St & Kinzie St",
+      "capacity_a": 19,
+      "rel10_rate_a": 1.0,
+      "rel10_rate_b": 1.0
+    },
+    {
+      "station_id": "2118391840318927564",
+      "station_name": "Riley O'Neil Memorial Station at City Hall",
+      "capacity_a": 30,
+      "rel10_rate_a": 1.0,
+      "rel10_rate_b": 1.0
+    },
+    {
+      "station_id": "2118772560060283098",
+      "station_name": "Wells St & Madison St",
+      "capacity_a": 30,
+      "rel10_rate_a": 1.0,
+      "rel10_rate_b": 1.0
+    },
+    {
+      "station_id": "2126182171734508022",
+      "station_name": "Leavitt St & Augusta Blvd",
+      "capacity_a": 15,
+      "rel10_rate_a": 1.0,
+      "rel10_rate_b": 1.0
+    },
+    {
+      "station_id": "2126942354115684484",
+      "station_name": "Halsted St & Fulton St",
+      "capacity_a": 15,
+      "rel10_rate_a": 1.0,
+      "rel10_rate_b": 1.0
+    },
+    {
+      "station_id": "2133966431192650344",
+      "station_name": "Wacker Dr & Randolph St",
+      "capacity_a": 24,
+      "rel10_rate_a": 1.0,
+      "rel10_rate_b": 1.0
+    },
+    {
+      "station_id": "2148486988012384726",
+      "station_name": "Wabash Ave & Jackson Blvd",
+      "capacity_a": 15,
+      "rel10_rate_a": 1.0,
+      "rel10_rate_b": 1.0
+    },
+    {
+      "station_id": "2168166459511991810",
+      "station_name": "Canal St & Lake St",
+      "capacity_a": 36,
+      "rel10_rate_a": 1.0,
+      "rel10_rate_b": 1.0
+    },
+    {
+      "station_id": "2218246099267533948",
+      "station_name": "Franklin St & Randolph St",
+      "capacity_a": 17,
+      "rel10_rate_a": 1.0,
+      "rel10_rate_b": 1.0
+    },
+    {
+      "station_id": "2239011021643536028",
+      "station_name": "Obama Presidential Center",
+      "capacity_a": 22,
+      "rel10_rate_a": 1.0,
+      "rel10_rate_b": 1.0
+    },
+    {
+      "station_id": "2272079023480114172",
+      "station_name": "Peoria St & Washington Blvd",
+      "capacity_a": 24,
+      "rel10_rate_a": 1.0,
+      "rel10_rate_b": 1.0
+    },
+    {
+      "station_id": "2277268816800494490",
+      "station_name": "Wabash Ave & Wacker Pl",
+      "capacity_a": 30,
+      "rel10_rate_a": 1.0,
+      "rel10_rate_b": 1.0
+    },
+    {
+      "station_id": "2283585115399584460",
+      "station_name": "Clark St & Lake St",
+      "capacity_a": 42,
+      "rel10_rate_a": 1.0,
+      "rel10_rate_b": 1.0
+    },
+    {
+      "station_id": "2289849737643835424",
+      "station_name": "Humboldt Park Fieldhouse",
+      "capacity_a": 15,
+      "rel10_rate_a": 1.0,
+      "rel10_rate_b": 1.0
+    },
+    {
+      "station_id": "759171ce-f355-4740-948d-e14bb8f7dc0e",
+      "station_name": "Avenue O & 134th St",
+      "capacity_a": 15,
+      "rel10_rate_a": 1.0,
+      "rel10_rate_b": 1.0
+    },
+    {
+      "station_id": "a3a3bc53-a135-11e9-9cda-0a87ae2ba916",
+      "station_name": "Wacker Dr & Washington St",
+      "capacity_a": 30,
+      "rel10_rate_a": 1.0,
+      "rel10_rate_b": 1.0
+    },
+    {
+      "station_id": "a3a41af5-a135-11e9-9cda-0a87ae2ba916",
+      "station_name": "Franklin St & Jackson Blvd",
+      "capacity_a": 39,
+      "rel10_rate_a": 1.0,
+      "rel10_rate_b": 1.0
+    },
+    {
+      "station_id": "a3a4203a-a135-11e9-9cda-0a87ae2ba916",
+      "station_name": "Dearborn St & Adams St 1",
+      "capacity_a": 30,
+      "rel10_rate_a": 1.0,
+      "rel10_rate_b": 1.0
+    },
+    {
+      "station_id": "a3a44476-a135-11e9-9cda-0a87ae2ba916",
+      "station_name": "State St & Randolph St",
+      "capacity_a": 42,
+      "rel10_rate_a": 1.0,
+      "rel10_rate_b": 1.0
+    },
+    {
+      "station_id": "a3a4591a-a135-11e9-9cda-0a87ae2ba916",
+      "station_name": "Larrabee St & Kingsbury St 1",
+      "capacity_a": 43,
+      "rel10_rate_a": 1.0,
+      "rel10_rate_b": 1.0
+    },
+    {
+      "station_id": "a3a4a202-a135-11e9-9cda-0a87ae2ba916",
+      "station_name": "McCormick Place",
+      "capacity_a": 27,
+      "rel10_rate_a": 1.0,
+      "rel10_rate_b": 1.0
+    },
+    {
+      "station_id": "a3a4ea00-a135-11e9-9cda-0a87ae2ba916",
+      "station_name": "Daley Center Plaza",
+      "capacity_a": 60,
+      "rel10_rate_a": 1.0,
+      "rel10_rate_b": 1.0
+    },
+    {
+      "station_id": "a3a513e9-a135-11e9-9cda-0a87ae2ba916",
+      "station_name": "Clinton St & Washington Blvd",
+      "capacity_a": 42,
+      "rel10_rate_a": 1.0,
+      "rel10_rate_b": 1.0
+    },
+    {
+      "station_id": "a3a52df5-a135-11e9-9cda-0a87ae2ba916",
+      "station_name": "Desplaines St & Randolph St",
+      "capacity_a": 23,
+      "rel10_rate_a": 1.0,
+      "rel10_rate_b": 1.0
+    },
+    {
+      "station_id": "a3a5428e-a135-11e9-9cda-0a87ae2ba916",
+      "station_name": "Orleans St & Merchandise Mart Plaza",
+      "capacity_a": 54,
+      "rel10_rate_a": 1.0,
+      "rel10_rate_b": 1.0
+    },
+    {
+      "station_id": "a3a5e353-a135-11e9-9cda-0a87ae2ba916",
+      "station_name": "Wentworth Ave & 24th St",
+      "capacity_a": 15,
+      "rel10_rate_a": 1.0,
+      "rel10_rate_b": 1.0
+    },
+    {
+      "station_id": "a3a634dd-a135-11e9-9cda-0a87ae2ba916",
+      "station_name": "State St & 33rd St",
+      "capacity_a": 15,
+      "rel10_rate_a": 1.0,
+      "rel10_rate_b": 1.0
+    },
+    {
+      "station_id": "a3a6f7a5-a135-11e9-9cda-0a87ae2ba916",
+      "station_name": "Franklin St & Lake St",
+      "capacity_a": 40,
+      "rel10_rate_a": 1.0,
+      "rel10_rate_b": 1.0
+    },
+    {
+      "station_id": "a3a78bc0-a135-11e9-9cda-0a87ae2ba916",
+      "station_name": "Columbus Dr & Randolph St",
+      "capacity_a": 72,
+      "rel10_rate_a": 1.0,
+      "rel10_rate_b": 1.0
+    },
+    {
+      "station_id": "a3a7aa0e-a135-11e9-9cda-0a87ae2ba916",
+      "station_name": "Indiana Ave & 40th St",
+      "capacity_a": 11,
+      "rel10_rate_a": 1.0,
+      "rel10_rate_b": 1.0
+    },
+    {
+      "station_id": "a3a9607f-a135-11e9-9cda-0a87ae2ba916",
+      "station_name": "Kedzie Ave & Milwaukee Ave",
+      "capacity_a": 31,
+      "rel10_rate_a": 1.0,
+      "rel10_rate_b": 1.0
+    },
+    {
+      "station_id": "a3a9d00a-a135-11e9-9cda-0a87ae2ba916",
+      "station_name": "LaSalle St & Jackson Blvd",
+      "capacity_a": 35,
+      "rel10_rate_a": 1.0,
+      "rel10_rate_b": 1.0
+    },
+    {
+      "station_id": "a3aa7897-a135-11e9-9cda-0a87ae2ba916",
+      "station_name": "Elston Ave & Wabansia Ave",
+      "capacity_a": 23,
+      "rel10_rate_a": 1.0,
+      "rel10_rate_b": 1.0
+    },
+    {
+      "station_id": "a3ac4a7c-a135-11e9-9cda-0a87ae2ba916",
+      "station_name": "Stony Island Ave & 71st St",
+      "capacity_a": 11,
+      "rel10_rate_a": 1.0,
+      "rel10_rate_b": 1.0
+    },
+    {
+      "station_id": "a3aca268-a135-11e9-9cda-0a87ae2ba916",
+      "station_name": "Sacramento Blvd & Franklin Blvd",
+      "capacity_a": 11,
+      "rel10_rate_a": 1.0,
+      "rel10_rate_b": 1.0
+    },
+    {
+      "station_id": "a3acc133-a135-11e9-9cda-0a87ae2ba916",
+      "station_name": "Paulina St & Flournoy St",
+      "capacity_a": 31,
+      "rel10_rate_a": 1.0,
+      "rel10_rate_b": 1.0
+    },
+    {
+      "station_id": "a3acdae2-a135-11e9-9cda-0a87ae2ba916",
+      "station_name": "Wentworth Ave & 63rd St",
+      "capacity_a": 11,
+      "rel10_rate_a": 1.0,
+      "rel10_rate_b": 1.0
+    },
+    {
+      "station_id": "a3acea44-a135-11e9-9cda-0a87ae2ba916",
+      "station_name": "Calumet Ave & 71st St",
+      "capacity_a": 11,
+      "rel10_rate_a": 1.0,
+      "rel10_rate_b": 1.0
+    },
+    {
+      "station_id": "a3ad711d-a135-11e9-9cda-0a87ae2ba916",
+      "station_name": "Ellis Ave & 55th St",
+      "capacity_a": 30,
+      "rel10_rate_a": 1.0,
+      "rel10_rate_b": 1.0
+    },
+    {
+      "station_id": "a3ad7b51-a135-11e9-9cda-0a87ae2ba916",
+      "station_name": "DuSable Museum",
+      "capacity_a": 11,
+      "rel10_rate_a": 1.0,
+      "rel10_rate_b": 1.0
+    },
+    {
+      "station_id": "a3addda0-a135-11e9-9cda-0a87ae2ba916",
+      "station_name": "Kedzie Ave & 24th St",
+      "capacity_a": 11,
+      "rel10_rate_a": 1.0,
+      "rel10_rate_b": 1.0
+    },
+    {
+      "station_id": "a3af5804-a135-11e9-9cda-0a87ae2ba916",
+      "station_name": "Ridge Blvd & Touhy Ave",
+      "capacity_a": 11,
+      "rel10_rate_a": 1.0,
+      "rel10_rate_b": 1.0
+    },
+    {
+      "station_id": "a3b0ccad-a135-11e9-9cda-0a87ae2ba916",
+      "station_name": "Ridge Blvd & Howard St",
+      "capacity_a": 11,
+      "rel10_rate_a": 1.0,
+      "rel10_rate_b": 1.0
+    },
+    {
+      "station_id": "a3b0d6ec-a135-11e9-9cda-0a87ae2ba916",
+      "station_name": "Clark St & Jarvis Ave",
+      "capacity_a": 11,
+      "rel10_rate_a": 1.0,
+      "rel10_rate_b": 1.0
+    },
+    {
+      "station_id": "a3b372b1-a135-11e9-9cda-0a87ae2ba916",
+      "station_name": "Dearborn St & Van Buren St",
+      "capacity_a": 15,
+      "rel10_rate_a": 1.0,
+      "rel10_rate_b": 1.0
+    },
+    {
+      "station_id": "a3b3820c-a135-11e9-9cda-0a87ae2ba916",
+      "station_name": "LaSalle Dr & Huron St",
+      "capacity_a": 30,
+      "rel10_rate_a": 1.0,
+      "rel10_rate_b": 1.0
+    },
+    {
+      "station_id": "a3b39bb0-a135-11e9-9cda-0a87ae2ba916",
+      "station_name": "Fairbanks St & Superior St",
+      "capacity_a": 11,
+      "rel10_rate_a": 1.0,
+      "rel10_rate_b": 1.0
+    },
+    {
+      "station_id": "a3ad8072-a135-11e9-9cda-0a87ae2ba916",
+      "station_name": "University Ave & 57th St",
+      "capacity_a": 48,
+      "rel10_rate_a": 1.0,
+      "rel10_rate_b": 0.8454545454545455
+    },
+    {
+      "station_id": "a3b3a0c8-a135-11e9-9cda-0a87ae2ba916",
+      "station_name": "Orleans St & Hubbard St",
+      "capacity_a": 11,
+      "rel10_rate_a": 1.0,
+      "rel10_rate_b": 0.8181818181818182
+    },
+    {
+      "station_id": "a3a7cd56-a135-11e9-9cda-0a87ae2ba916",
+      "station_name": "Laflin St & Cullerton St",
+      "capacity_a": 15,
+      "rel10_rate_a": 0.9545454545454546,
+      "rel10_rate_b": 0.9636363636363636
+    },
+    {
+      "station_id": "2155141472647710942",
+      "station_name": "Dearborn St & Washington St",
+      "capacity_a": 18,
+      "rel10_rate_a": 0.9090909090909091,
+      "rel10_rate_b": 1.0
+    },
+    {
+      "station_id": "a3aca790-a135-11e9-9cda-0a87ae2ba916",
+      "station_name": "Artesian Ave & Hubbard St",
+      "capacity_a": 28,
+      "rel10_rate_a": 0.8818181818181818,
+      "rel10_rate_b": 1.0
+    },
+    {
+      "station_id": "2149950859971400242",
+      "station_name": "Larrabee St & Kingsbury St 2",
+      "capacity_a": 27,
+      "rel10_rate_a": 0.8818181818181818,
+      "rel10_rate_b": 0.8090909090909091
+    },
+    {
+      "station_id": "a3a42fa7-a135-11e9-9cda-0a87ae2ba916",
+      "station_name": "LaSalle St & Adams St",
+      "capacity_a": 15,
+      "rel10_rate_a": 0.8636363636363636,
+      "rel10_rate_b": 1.0
+    },
+    {
+      "station_id": "a3a965b2-a135-11e9-9cda-0a87ae2ba916",
+      "station_name": "Hermitage Ave & Polk St",
+      "capacity_a": 16,
+      "rel10_rate_a": 0.8636363636363636,
+      "rel10_rate_b": 1.0
+    },
+    {
+      "station_id": "2162605010317203902",
+      "station_name": "St. Clair St & Erie St 2",
+      "capacity_a": 30,
+      "rel10_rate_a": 0.8272727272727273,
+      "rel10_rate_b": 1.0
+    },
+    {
+      "station_id": "a3a4d069-a135-11e9-9cda-0a87ae2ba916",
+      "station_name": "Canal St & Jackson Blvd",
+      "capacity_a": 31,
+      "rel10_rate_a": 0.8090909090909091,
+      "rel10_rate_b": 1.0
+    },
+    {
+      "station_id": "a3a8711c-a135-11e9-9cda-0a87ae2ba916",
+      "station_name": "Morgan St & Polk St",
+      "capacity_a": 19,
+      "rel10_rate_a": 0.8,
+      "rel10_rate_b": 1.0
+    },
+    {
+      "station_id": "2108035409441534756",
+      "station_name": "Green St & Lake St ",
+      "capacity_a": 11,
+      "rel10_rate_a": 0.5818181818181818,
+      "rel10_rate_b": 1.0
+    },
+    {
+      "station_id": "a3a46896-a135-11e9-9cda-0a87ae2ba916",
+      "station_name": "Wells St & Randolph St",
+      "capacity_a": 42,
+      "rel10_rate_a": 0.5363636363636364,
+      "rel10_rate_b": 1.0
+    },
+    {
+      "station_id": "2154766968679369322",
+      "station_name": "Dearborn St & Adams St 2",
+      "capacity_a": 18,
+      "rel10_rate_a": 0.5272727272727272,
+      "rel10_rate_b": 1.0
+    },
+    {
+      "station_id": "a3a4ac3f-a135-11e9-9cda-0a87ae2ba916",
+      "station_name": "Sheffield Ave & Fullerton Ave",
+      "capacity_a": 28,
+      "rel10_rate_a": 0.5,
+      "rel10_rate_b": 0.7090909090909091
+    }
+  ],
+  "interpretation_limits": [
+    "Two single two-hour late-evening intervals (a Saturday night into Sunday, and a Tuesday night into Wednesday, local time); they cannot establish a recurring weekly or weekday pattern.",
+    "Rates in a 2-hour window are coarse (at most ~one observation per common minute slot per station)."
+  ]
+}

@@ -1,0 +1,167 @@
+{
+  "processing_note": "Window A after 2026-12-07 07:27:01 UTC and all of Window B were transformed locally from archived Bronze JSON with DuckDB (sql/feedback/00_transform_supplemental_status.sql), not by a new Dataproc Spark Structured Streaming run. Supplemental Parquet is kept in /tmp/divvy_feedback/supplemental_status (not in Git, not in the Silver directory); original Silver and supplement are combined only through a DuckDB view.",
+  "bronze_objects_listed": 1817,
+  "bronze_objects_already_in_silver": 1578,
+  "bronze_objects_processed_locally": 239,
+  "envelope_vs_filename_timestamp_mismatches": 0,
+  "transform_fidelity_check": {
+    "description": "Same local transform applied to Bronze files already processed by Spark; all 19 Silver columns compared row by row (EXCEPT ALL both directions).",
+    "sample_objects": [
+      "bronze/gbfs/station_status/dt=2026-12-06/status_20261206T045805858022Z.json",
+      "bronze/gbfs/station_status/dt=2026-12-06/status_20261206T135502135012Z.json",
+      "bronze/gbfs/station_status/dt=2026-12-06/status_20261206T224101327122Z.json",
+      "bronze/gbfs/station_status/dt=2026-12-07/status_20261207T072701300433Z.json"
+    ],
+    "metadata_versions_used": [
+      "2026-12-06",
+      "2026-12-06",
+      "2026-12-06",
+      "2026-12-07"
+    ],
+    "local_transform_rows": 8340,
+    "spark_silver_rows": 8340,
+    "rows_only_in_local_transform": 0,
+    "rows_only_in_spark_silver": 0,
+    "passed": true
+  },
+  "original_silver": {
+    "records": 3290130,
+    "snapshots": 1578
+  },
+  "supplemental": {
+    "records": 498477,
+    "snapshots": 239,
+    "records_without_metadata": 0,
+    "records_missing_capacity": 0,
+    "by_metadata_version": [
+      {
+        "metadata_version": "2026-12-07",
+        "snapshots": 77,
+        "records": 160545,
+        "matched_records": 160545,
+        "metadata_match_rate": 1.0,
+        "first_ts": "2026-12-07 07:28:01.342245",
+        "last_ts": "2026-12-07 08:44:08.054314"
+      },
+      {
+        "metadata_version": "2026-12-09",
+        "snapshots": 162,
+        "records": 337932,
+        "matched_records": 337932,
+        "metadata_match_rate": 1.0,
+        "first_ts": "2026-12-09 04:32:10.647790",
+        "last_ts": "2026-12-09 07:12:08.958194"
+      }
+    ]
+  },
+  "combined": {
+    "records": 3788607,
+    "unique_snapshots": 1817,
+    "unique_station_ids": 2087,
+    "duplicate_station_snapshot_pairs": 0
+  },
+  "windows": [
+    {
+      "observation_window": "A",
+      "snapshots": 1655,
+      "records": 3450675,
+      "first_utc": "2026-12-06 04:58:05.858022",
+      "last_utc": "2026-12-07 08:44:08.054314",
+      "first_local": "2026-12-05 22:58:05.858022",
+      "last_local": "2026-12-07 02:44:08.054314",
+      "span_hours": 27.767276747777778,
+      "observed_minute_slots": 1655,
+      "expected_minute_slots": 1667,
+      "metadata_versions": "2026-12-07,2026-12-06",
+      "rows_matched_to_metadata_rate": 1.0,
+      "rows_matched_to_window_metadata_rate": 1.0,
+      "min_rows_per_snapshot": 2085,
+      "max_rows_per_snapshot": 2085,
+      "rows_missing_capacity": 0,
+      "rows_nonpositive_capacity": 0,
+      "coded_rows_capacity_le_2": 0,
+      "rows_capacity_differs_from_metadata": 0,
+      "coded_rows": 1959520,
+      "coded_stations": 1184,
+      "stale_share_all_rows": 0.4563376730639657,
+      "stale_share_coded_rows": 0.042621662447946435,
+      "installed_share_coded_rows": 1.0,
+      "renting_share_coded_rows": 0.9788892177676165,
+      "valid_rows_all_feed": 1874475,
+      "eligible_obs": 1874475,
+      "eligible_share_coded_rows": 0.9565990650771617
+    },
+    {
+      "observation_window": "B",
+      "snapshots": 162,
+      "records": 337932,
+      "first_utc": "2026-12-09 04:32:10.647790",
+      "last_utc": "2026-12-09 07:12:08.958194",
+      "first_local": "2026-12-08 22:32:10.647790",
+      "last_local": "2026-12-09 01:12:08.958194",
+      "span_hours": 2.6661973344444445,
+      "observed_minute_slots": 161,
+      "expected_minute_slots": 161,
+      "metadata_versions": "2026-12-09",
+      "rows_matched_to_metadata_rate": 1.0,
+      "rows_matched_to_window_metadata_rate": 1.0,
+      "min_rows_per_snapshot": 2086,
+      "max_rows_per_snapshot": 2086,
+      "rows_missing_capacity": 0,
+      "rows_nonpositive_capacity": 0,
+      "coded_rows_capacity_le_2": 0,
+      "rows_capacity_differs_from_metadata": 0,
+      "coded_rows": 191970,
+      "coded_stations": 1185,
+      "stale_share_all_rows": 0.45135115940485065,
+      "stale_share_coded_rows": 0.0341928426316612,
+      "installed_share_coded_rows": 1.0,
+      "renting_share_coded_rows": 0.9832786372870761,
+      "valid_rows_all_feed": 184930,
+      "eligible_obs": 184930,
+      "eligible_share_coded_rows": 0.9633276032713445
+    }
+  ],
+  "collection_gaps_over_120s_within_windows": [
+    {
+      "gap_start_utc": "2026-12-06 04:58:05.858022",
+      "gap_end_utc": "2026-12-06 05:10:36.370614",
+      "gap_start_local": "2026-12-05 22:58:05.858022",
+      "gap_end_local": "2026-12-05 23:10:36.370614",
+      "window_before_gap": "A",
+      "window_after_gap": "A",
+      "gap_seconds": 750.512592,
+      "gap_hours": 0.20847572,
+      "is_between_windows": false
+    },
+    {
+      "gap_start_utc": "2026-12-06 19:51:01.198433",
+      "gap_end_utc": "2026-12-06 19:53:01.681276",
+      "gap_start_local": "2026-12-06 13:51:01.198433",
+      "gap_end_local": "2026-12-06 13:53:01.681276",
+      "window_before_gap": "A",
+      "window_after_gap": "A",
+      "gap_seconds": 120.482843,
+      "gap_hours": 0.03346745638888889,
+      "is_between_windows": false
+    }
+  ],
+  "collection_interruption_between_windows": [
+    {
+      "gap_start_utc": "2026-12-07 08:44:08.054314",
+      "gap_end_utc": "2026-12-09 04:32:10.647790",
+      "gap_start_local": "2026-12-07 02:44:08.054314",
+      "gap_end_local": "2026-12-08 22:32:10.647790",
+      "window_before_gap": "A",
+      "window_after_gap": "B",
+      "gap_seconds": 157682.593476,
+      "gap_hours": 43.800720410000004,
+      "is_between_windows": true
+    }
+  ],
+  "metadata_versions_used": {
+    "original_analysis": "2026-12-07 (identical content to 2026-12-06)",
+    "extended_analysis": "ASOF: latest archived metadata collected at or before each snapshot"
+  },
+  "description_caveat": "Observed snapshots in two separate windows with a collection interruption between them; this is not continuous multi-day monitoring."
+}

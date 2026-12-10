@@ -4,6 +4,59 @@
 **Owner:** Qi Li  
 **Business question:** Which Chicago Divvy stations most often have 0–2 bikes, and during which local hours do shortages occur?
 
+## Post-submission Improvements Based on Instructor Feedback
+
+> **Scope.** This section and [`docs/feedback_revision.md`](docs/feedback_revision.md) describe a **supplemental follow-up analysis** added after submission, in response to three suggestions in the instructor's informational draft feedback: a longer observation window with a ranking-stability check, a capacity-relative shortage definition, and a geographic map. **Everything below this section is the original submitted analysis and is unchanged.** That includes the Q1–Q8 results, `outputs/*.csv`, `metrics.json`, the validation files, the presentation and the speaker notes. The previously recorded presentation describes the original submitted analysis only. Supplemental outputs are kept separately in [`outputs/feedback_revision/`](outputs/feedback_revision/).
+
+| Topic | Original submission | Supplemental follow-up |
+|---|---|---|
+| Station-status data | 1,578 snapshots, 3,290,130 records (Dec 5 22:58 → Dec 7 01:27 Chicago) | **1,817 snapshots, 3,788,607 records:** Window A (Dec 5 22:58 → Dec 7 02:44, 1,655 snapshots) and Window B (Dec 8 22:32 → Dec 9 01:12, 162 snapshots), separated by a **43.8-hour collection interruption** |
+| Additional records | — | **239 archived Bronze snapshots / 498,477 records** absent from committed Silver, transformed **locally with DuckDB**. This is separate from the previously demonstrated Spark Structured Streaming pipeline; the Spark rules were re-implemented and checked against Spark output on 8,340 rows with 0 differences. No cloud resource or GCS object was changed. |
+| Shortage definition | Fixed: ≤ 2 bikes | Primary: **≤ 10% of capacity** (15% and 20% as sensitivity checks). These are heuristic thresholds. |
+| Tiny racks | Already excluded: the operational scope keeps only coded GBFS locations, and none has capacity ≤ 2 | Explicit `capacity > 2` filter as well. The relative rule further improves comparability across station sizes. |
+
+**Key supplemental results.** Full numbers, denominators and caveats are in [`docs/feedback_revision.md`](docs/feedback_revision.md).
+
+- **Threshold sensitivity (original data, same 1,787,782 eligible observations).**
+  - Shortage observations: fixed ≤ 2 = 474,032 (26.5%); 10% = 253,774 (14.2%); 15% = 427,174 (23.9%); 20% = 614,878 (34.4%).
+  - Stations short in 100% of observations: 156 / 55 / 120 / 222 of 1,176.
+  - Top-20 overlap with the fixed rule: 16/20 (10%), 20/20 (15%), 18/20 (20%).
+  - The lower 10% rate reflects the **changed definition, not better bike availability**.
+- **Ranking stability.** Matched-time comparison over Sat Dec 5 23:00–01:00 vs Tue Dec 8 23:00–01:00, using 110 common minute slots and 1,089 stations with ≥ 80% coverage in each window.
+  - Spearman ρ = 0.386.
+  - The Top-10 (1/10) and Top-20 (3/20) overlaps are dominated by ties: 125 and 138 stations sit at 100%.
+  - 58 stations were short in every matched observation of both windows, and 73 were short ≥ 50% of the time in both.
+  - Among the 283 stations short at least once, rankings were not stable (ρ = −0.276).
+  - Two late-evening intervals cannot establish a recurring weekly pattern.
+- **Hourly shortage (fixed vs 10%).** Most local hours are observed on only one date. Window B adds only hours 22–01. Observed hourly peaks are not usual peaks.
+- **Historical demand (trips, Oct 2025 – Sep 2026; 261 weekdays, 104 weekend days).**
+  - Weekday peaks at 17:00 (1,954 departures/day) and 08:00 (1,215); weekend peaks at 15:00 (1,366).
+  - December 2025 (23 weekdays, 8 weekend days): weekday 17:00 (516/day), weekend 15:00 (282/day). December demand is about one-sixth of summer demand.
+  - Trip departures are observed usage and **cannot replace historical station inventory**.
+- **Map.** Top 20 stations under the 10% rule on the extended data, restricted to 1,070 stations with ≥ 80% coverage in each window. All 20 are short in 100% of their observations, and 32 eligible stations share that rate.
+
+| Figure | Output |
+|---|---|
+| Threshold sensitivity | [`shortage_threshold_comparison.png`](outputs/feedback_revision/shortage_threshold_comparison.png), [`capacity_relative_top20.png`](outputs/feedback_revision/capacity_relative_top20.png) |
+| Coverage | [`collection_coverage.png`](outputs/feedback_revision/collection_coverage.png), [`extended_data_integrity.json`](outputs/feedback_revision/extended_data_integrity.json) |
+| Stability | [`station_shortage_stability.png`](outputs/feedback_revision/station_shortage_stability.png), [`station_stability_summary.json`](outputs/feedback_revision/station_stability_summary.json) |
+| Hourly | [`hourly_shortage_comparison.png`](outputs/feedback_revision/hourly_shortage_comparison.png) |
+| Demand | [`historical_weekday_weekend_demand.png`](outputs/feedback_revision/historical_weekday_weekend_demand.png), [`december_weekday_weekend_demand.png`](outputs/feedback_revision/december_weekday_weekend_demand.png) |
+| Map | [`station_shortage_map.png`](outputs/feedback_revision/station_shortage_map.png), [`station_shortage_map.html`](outputs/feedback_revision/station_shortage_map.html) (Leaflet; needs internet for tiles), [`station_shortage_map_data.csv`](outputs/feedback_revision/station_shortage_map_data.csv) |
+
+![Station shortage map](outputs/feedback_revision/station_shortage_map.png)
+
+**Reproduce.** Run `python analysis/prepare_feedback_status.py` and then `python analysis/run_feedback_analysis.py`. The first script uses read-only GCS access and works in `/tmp`; the second runs `sql/feedback/01–13`. `analysis/run_queries.py` still runs only the original Q1–Q8.
+
+**Validation.** All 57 checks in [`validation_summary.json`](outputs/feedback_revision/validation_summary.json) passed. They include exact reproduction of the original results, an independent pandas recomputation of the capacity-relative aggregates, and Bronze ↔ Silver ↔ supplement reconciliation. Operational recommendations remain heuristic and were not validated in real-world deployment.
+
+**Remaining limitations.**
+- The data is still **not a full week of continuous availability monitoring**: two windows, about 1.2 days of observed snapshots, mostly one December Sunday. The observation-window concern is reduced, not resolved.
+- Ranking stability rests on two two-hour evening intervals.
+- The 10% rule is a heuristic.
+- Coded locations are a proxy for physical stations.
+- The supplemental Parquet lives in `/tmp` and is regenerated, not committed.
+
 ## 1. Business problem and audience
 
 Divvy riders can arrive at a station and find no bikes. Divvy **operations and rebalancing teams** are the target audience. Their rebalancing capacity is limited, so they need to decide which stations and time periods to look at first. This project ranks stations by the share of valid snapshots with 0–2 available bikes. It also compares those patterns with historical trip departures at the same station and local hour, using a station-ID mapping through GBFS `short_name` (section 4). The result is a descriptive prioritization signal. It is not a claim that trip demand caused a shortage, and it has not been tested in real-world rebalancing.

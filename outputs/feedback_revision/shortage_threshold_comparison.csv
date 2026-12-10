@@ -1,0 +1,5 @@
+rule_order,rule,rule_label,snapshots,valid_obs,shortage_obs,shortage_rate,stations_ranked_min10_obs,stations_100pct_shortage,stations_0pct_shortage,top20_overlap_with_fixed,rate_at_rank_20,stations_tied_at_rank_20_rate
+1,fixed_le_2,Fixed: bikes <= 2,1578,1787782,474032,0.2651508964739549,1176,156,685,20,1.0,156
+2,relative_10pct,Relative: bikes <= 10% of capacity (primary),1578,1787782,253774,0.14194907432785428,1176,55,851,16,1.0,55
+3,relative_15pct,Relative: bikes <= 15% of capacity (sensitivity),1578,1787782,427174,0.23894076570857073,1176,120,732,20,1.0,120
+4,relative_20pct,Relative: bikes <= 20% of capacity (sensitivity),1578,1787782,614878,0.34393343259972414,1176,222,622,18,1.0,222
