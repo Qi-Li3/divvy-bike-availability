@@ -57,6 +57,37 @@
 - Coded locations are a proxy for physical stations.
 - The supplemental Parquet lives in `/tmp` and is regenerated, not committed.
 
+## Post-submission Extension: One Month of Historical Station Availability (CityBikes, October 2026)
+
+> **Scope.** A second supplemental analysis addressing the observation-window concern with **30 complete local days (Oct 1–30, 2026)** of third-party station-inventory data. Details, denominators and caveats are in [`docs/citybikes_history.md`](docs/citybikes_history.md); outputs are in [`outputs/citybikes_history/`](outputs/citybikes_history/). The original submission and the first follow-up above are unchanged. **October and December are not one continuous period**, and the three datasets are different in kind: December GBFS = self-collected regular snapshots; October CityBikes = third-party **inventory-change events**; Divvy trips = completed trips.
+>
+> **Attribution.** Bike-share data by CityBikes contributors and available from https://data.citybik.es. Citation: CityBikes contributors. (2026) Bike-share data retrieved from https://data.citybik.es. The data is licensed under **ODbL v1.0**; derivative database outputs in `outputs/citybikes_history/` are offered under ODbL v1.0 with provenance retained, no ownership is claimed, and the operator's own terms (Divvy Data License Agreement) may also apply ([`LICENSE_NOTICE.md`](outputs/citybikes_history/LICENSE_NOTICE.md)). The raw dump (14,732,001 bytes, 1,616,897 records) is not committed.
+
+**Method.** Rows are written only when a station's `(bikes, free)` changes, so rates are **time-weighted**: valid shortage duration / valid duration from state intervals (`LEAD` before filtering), each state carried for at most **6 h** (1 h / 24 h / uncapped as sensitivity), split at local-hour boundaries. Eligible states: non-virtual, `extra.slots` > 2, renting, fresh (≤ 300 s). Primary rule: bikes ≤ 10% of `extra.slots`. Station key: native ID (`nuid` = GBFS `station_id`); identities are never merged by name.
+
+**Key results (primary 6 h policy).**
+
+- **Coverage:** 1,185 stations; 532,685 valid of 853,200 possible station-hours (62.4%). No network-wide collection gap > 15 min (max 360 s). The cap mostly changes coverage (36%–98%), not the rate (16.0%–17.7%) or the station ranking (ρ ≥ 0.968 vs primary).
+- **Overall:** 90,726 / 532,685 valid station-hours = **17.0%** relative shortage (15%: 24.7%; 20%: 34.2%; fixed ≤ 2: 25.8%; empty: 6.9%).
+- **Daily:** 12.5% (Fri Oct 2) to 23.4% (Sun Oct 11); equal-day mean 17.0%, SD 2.3 pp.
+- **Hourly** (fixed panel of 586 well-observed stations; hours need ≥ 20 adequately covered dates; 05:00–06:00 not ranked): peak **11:00 (23.3%)**, low 07:00 (14.6%). 11:00 was the daily peak on 6 of 18 fully covered dates — the peak hour varies by day.
+- **Weekday vs weekend:** 16.8% (22 days) vs 17.6% (8 days); weekdays peak at 11:00 with a 16:00 dip, weekends peak later at 15:00.
+- **Daily ranking stability** (242 stations with ≥ 80% coverage on all 30 days, 29 consecutive-day pairs): median Spearman **0.54**, median Top-20 overlap **7 / 20** (not a tie artefact). **No station is short (≥ 50% of the day) on ≥ 80% of days**; 16 are on ≥ 50% of days, mostly in the Loop / West Loop — shortage at the worst stations is recurrent but intermittent.
+- **October vs December:** 2,077 / 2,082 October IDs match December GBFS IDs one-to-one (all within 100 m); 561 comparable stations. Station-rate Spearman **0.39**; Top-20 overlap 6 / 20; ≥ 50% stations: 5 (Oct) vs 97 (Dec). December's ~1.3-day window produces far more extreme station rates; its Top 20 should not be read as a stable monthly ranking. Source, method, season and coverage all differ; no causal claim.
+- **Validation:** 37 / 37 checks passed ([`validation_summary.json`](outputs/citybikes_history/validation_summary.json)), including an independent pandas recomputation of duration totals and synthetic known-duration tests across midnight, stale events, the cap and a network gap.
+
+| Figure | Output |
+|---|---|
+| Daily / hourly / weekday–weekend | [`daily_shortage.png`](outputs/citybikes_history/daily_shortage.png), [`hourly_shortage.png`](outputs/citybikes_history/hourly_shortage.png), [`weekday_weekend_shortage.png`](outputs/citybikes_history/weekday_weekend_shortage.png) |
+| Carry-forward sensitivity | [`carry_forward_sensitivity.png`](outputs/citybikes_history/carry_forward_sensitivity.png) |
+| Stability / ranking | [`daily_ranking_stability.png`](outputs/citybikes_history/daily_ranking_stability.png), [`historical_station_ranking.png`](outputs/citybikes_history/historical_station_ranking.png) |
+| October vs December | [`october_december_comparison.png`](outputs/citybikes_history/october_december_comparison.png), [`october_december_summary.json`](outputs/citybikes_history/october_december_summary.json) |
+| Map | [`historical_shortage_map.png`](outputs/citybikes_history/historical_shortage_map.png) |
+
+**Reproduce.** `python analysis/run_citybikes_analysis.py` (downloads the dump to `/tmp/divvy_citybikes/` with `curl` if missing, runs `sql/citybikes/01–17` in DuckDB, writes outputs and validation; no cloud resources).
+
+**Limitations.** Change events do not record renting/status changes without a count change; valid coverage is partial and selective (quiet stations and nights under-represented); the 6 h cap and 10% threshold are judgment calls; the hourly panel was adopted after the universe-wide coverage check failed; one month and one season only; descriptive, not causal, and not unmet demand.
+
 ## 1. Business problem and audience
 
 Divvy riders can arrive at a station and find no bikes. Divvy **operations and rebalancing teams** are the target audience. Their rebalancing capacity is limited, so they need to decide which stations and time periods to look at first. This project ranks stations by the share of valid snapshots with 0–2 available bikes. It also compares those patterns with historical trip departures at the same station and local hour, using a station-ID mapping through GBFS `short_name` (section 4). The result is a descriptive prioritization signal. It is not a claim that trip demand caused a shortage, and it has not been tested in real-world rebalancing.

@@ -1,0 +1,493 @@
+{
+  "generated_at_utc": "2026-12-10T06:53:02.733392+00:00",
+  "checks_total": 37,
+  "checks_passed": 37,
+  "checks_failed": [],
+  "all_checks_passed": true,
+  "checks": [
+    {
+      "check": "source_file_matches_verified_characteristics",
+      "passed": true,
+      "expected": {
+        "bytes": 14732001,
+        "records": 1616897,
+        "ids": 2079,
+        "nuids": 2082,
+        "names": 2089,
+        "first_ts": "2026-10-01 00:01:19",
+        "last_ts": "2026-10-31 23:59:31",
+        "utc_dates": 31
+      },
+      "actual": {
+        "bytes": 14732001,
+        "records": 1616897,
+        "ids": 2079,
+        "nuids": 2082,
+        "names": 2089,
+        "first_ts": "2026-10-01 00:01:19",
+        "last_ts": "2026-10-31 23:59:31",
+        "utc_dates": 31
+      },
+      "detail": null
+    },
+    {
+      "check": "station_key_nuid_has_single_citybikes_id_and_equals_extra_uid",
+      "passed": true,
+      "expected": {
+        "ids_per_nuid": 1,
+        "nuid_ne_uid": 0
+      },
+      "actual": {
+        "ids_per_nuid": 1,
+        "nuid_ne_uid": 0
+      },
+      "detail": null
+    },
+    {
+      "check": "one_to_many_ids_reported_not_merged",
+      "passed": true,
+      "expected": "3 CityBikes ids x 2 nuids listed; nuid unique in station outputs",
+      "actual": {
+        "rows_listed": 6,
+        "ranking_nuid_unique": true
+      },
+      "detail": null
+    },
+    {
+      "check": "no_duplicate_or_conflicting_station_timestamps",
+      "passed": true,
+      "expected": 0,
+      "actual": {
+        "duplicates": 0,
+        "conflicts": 0
+      },
+      "detail": null
+    },
+    {
+      "check": "invalid_observations_excluded_from_valid_time",
+      "passed": true,
+      "expected": 0,
+      "actual": "eligible_state never true for stale / not renting / capacity<=2 / negative / virtual rows",
+      "detail": null
+    },
+    {
+      "check": "no_negative_or_overlapping_intervals",
+      "passed": true,
+      "expected": 0,
+      "actual": {
+        "negative_or_misordered": 0,
+        "overlapping": 0
+      },
+      "detail": null
+    },
+    {
+      "check": "no_duration_outside_target_period",
+      "passed": true,
+      "expected": "2026-10-01..2026-10-30 local",
+      "actual": [
+        "2026-10-01 05:00:00",
+        "2026-10-31 04:00:00",
+        "2026-10-01",
+        "2026-10-30"
+      ],
+      "detail": null
+    },
+    {
+      "check": "chicago_offset_constant_in_period_no_dst_change",
+      "passed": true,
+      "expected": [
+        -5.0
+      ],
+      "actual": [
+        -5.0
+      ],
+      "detail": null
+    },
+    {
+      "check": "hour_splitting_preserves_interval_durations",
+      "passed": true,
+      "expected": "pieces sum = clipped interval durations",
+      "actual": {
+        "raw": [
+          5345550889.0,
+          5345550889.0
+        ],
+        "valid_6h": [
+          1917667495.0,
+          1917667495.0
+        ]
+      },
+      "detail": null
+    },
+    {
+      "check": "shortage_never_exceeds_valid_duration",
+      "passed": true,
+      "expected": 0,
+      "actual": 0,
+      "detail": null
+    },
+    {
+      "check": "valid_never_exceeds_possible_station_hour",
+      "passed": true,
+      "expected": 0,
+      "actual": 0,
+      "detail": null
+    },
+    {
+      "check": "relative_thresholds_monotonic_per_station_hour",
+      "passed": true,
+      "expected": 0,
+      "actual": 0,
+      "detail": null
+    },
+    {
+      "check": "relative_thresholds_monotonic_overall",
+      "passed": true,
+      "expected": "rel10 <= rel15 <= rel20",
+      "actual": [
+        0.1703181901198153,
+        0.2471005120728711,
+        0.34224944976709837
+      ],
+      "detail": null
+    },
+    {
+      "check": "station_day_valid_le_24h",
+      "passed": true,
+      "expected": "<= 24 h",
+      "actual": 24.0,
+      "detail": null
+    },
+    {
+      "check": "coverage_decomposition_sums_to_possible",
+      "passed": true,
+      "expected": "valid+invalid+cf+gap+unobserved = possible",
+      "actual": 3.637978807091713e-12,
+      "detail": null
+    },
+    {
+      "check": "daily_and_hourly_duration_totals_reconcile",
+      "passed": true,
+      "expected": 532685.4152777778,
+      "actual": {
+        "station_hour": 532685.4152777778,
+        "daily": 532685.4152777778,
+        "hourly_by_date": 532685.4152777777,
+        "hourly": 532685.4152777777,
+        "station_day": 532685.4152777778,
+        "coverage": 532685.4152777778
+      },
+      "detail": null
+    },
+    {
+      "check": "weekday_weekend_totals_reconcile",
+      "passed": true,
+      "expected": {
+        "weekday_days": 22,
+        "weekend_days": 8,
+        "valid_h": 532685.4152777778
+      },
+      "actual": {
+        "days": {
+          "weekday": 22,
+          "weekend": 8
+        },
+        "valid_h": 532685.4152777777
+      },
+      "detail": null
+    },
+    {
+      "check": "carry_forward_valid_duration_monotonic_in_cap",
+      "passed": true,
+      "expected": "1h <= 6h <= 24h <= uncapped",
+      "actual": [
+        309810.71,
+        532685.4152777778,
+        691142.3627777778,
+        833323.4763888889
+      ],
+      "detail": null
+    },
+    {
+      "check": "ranking_uses_stated_coverage_threshold",
+      "passed": true,
+      "expected": ">= 0.8",
+      "actual": {
+        "eligible": 586,
+        "min_coverage": 0.8002743055555556
+      },
+      "detail": null
+    },
+    {
+      "check": "hour_ranking_uses_stated_adequacy_rule",
+      "passed": true,
+      "expected": "cell coverage >= 0.8 on the fixed panel; rankable hours >= 20 adequate dates",
+      "actual": {
+        "rankable_hours": 22,
+        "non_rankable": [
+          5,
+          6
+        ]
+      },
+      "detail": null
+    },
+    {
+      "check": "daily_stability_uses_stated_station_day_threshold",
+      "passed": true,
+      "expected": "consistent set >= 0.8 on all 30 days; 29 consecutive pairs x 2 sets",
+      "actual": {
+        "consistent_stations": 242,
+        "rows": 58,
+        "pairwise_n_range": [
+          436,
+          567
+        ]
+      },
+      "detail": null
+    },
+    {
+      "check": "id_matching_is_one_to_one_no_many_to_many",
+      "passed": true,
+      "expected": true,
+      "actual": {
+        "rows": 2090,
+        "matched": 2077
+      },
+      "detail": null
+    },
+    {
+      "check": "comparable_stations_coordinate_verified",
+      "passed": true,
+      "expected": "<= 100.0 m",
+      "actual": 98.56766469365301,
+      "detail": null
+    },
+    {
+      "check": "independent_pandas_duration_weighted_recomputation",
+      "passed": true,
+      "expected": {
+        "valid_s": 1917667495.0,
+        "rel10_s": 326613657.0,
+        "oct15_valid_s": 62391403.0,
+        "oct15_rel10_s": 10179913.0
+      },
+      "actual": {
+        "valid_s": 1917667495.0,
+        "rel10_s": 326613657.0,
+        "oct15_valid_s": 62391403.0,
+        "oct15_rel10_s": 10179913.0
+      },
+      "detail": "pandas: JSON parsing, groupby-shift intervals, 6 h cap and day clipping without hour splitting or DuckDB"
+    },
+    {
+      "check": "synthetic_intervals_midnight_stale_cap_and_end",
+      "passed": true,
+      "expected": {
+        "daily": {
+          "('S1', '2026-10-01')": [
+            1.5,
+            1.5,
+            1.5,
+            1.5
+          ],
+          "('S1', '2026-10-02')": [
+            15.0,
+            7.25,
+            1.25,
+            7.25
+          ]
+        },
+        "22h_oct1_s": 1800,
+        "00h_oct2_s": 3600,
+        "01h_valid_rel10_s": [
+          3600,
+          900
+        ],
+        "03h_valid_invalid_s": [
+          0,
+          3600
+        ],
+        "cf_excluded_oct2_h": 8.0,
+        "valid_1h_cap_oct2_h": 3.0,
+        "valid_uncapped_oct2_h": 23.0,
+        "universe": [
+          "S1"
+        ]
+      },
+      "actual": {
+        "daily": {
+          "('S1', '2026-10-01')": [
+            1.5,
+            1.5,
+            1.5,
+            1.5
+          ],
+          "('S1', '2026-10-02')": [
+            15.0,
+            7.25,
+            1.25,
+            7.25
+          ]
+        },
+        "22h_oct1_s": 1800.0,
+        "00h_oct2_s": 3600.0,
+        "01h_valid_rel10_s": [
+          3600.0,
+          900.0
+        ],
+        "03h_valid_invalid_s": [
+          0.0,
+          3600.0
+        ],
+        "cf_excluded_oct2_h": 8.0,
+        "valid_1h_cap_oct2_h": 3.0,
+        "valid_uncapped_oct2_h": 23.0,
+        "universe": [
+          "S1"
+        ]
+      },
+      "detail": "Event at 22:30 (empty) -> 01:15 crosses local midnight; stale event stops carry-forward; 9 h gap capped at 6 h; last event carried until the period end only up to the cap; capacity-2 rack never eligible."
+    },
+    {
+      "check": "synthetic_network_gap_truncates_interval",
+      "passed": true,
+      "expected": {
+        "valid_oct2_h": 9.0,
+        "gap_excluded_oct2_h": 9.0
+      },
+      "actual": {
+        "valid_oct2_h": 9.0,
+        "gap_excluded_oct2_h": 9.0
+      },
+      "detail": "A network-wide silence > threshold starting at the 04:00 event removes that 9 h interval entirely."
+    },
+    {
+      "check": "figure_daily_shortage",
+      "passed": true,
+      "expected": "non-empty, readable",
+      "actual": {
+        "bytes": 154181,
+        "pixels": "1593x1051"
+      },
+      "detail": null
+    },
+    {
+      "check": "figure_hourly_shortage",
+      "passed": true,
+      "expected": "non-empty, readable",
+      "actual": {
+        "bytes": 167759,
+        "pixels": "1593x1104"
+      },
+      "detail": null
+    },
+    {
+      "check": "figure_weekday_weekend_shortage",
+      "passed": true,
+      "expected": "non-empty, readable",
+      "actual": {
+        "bytes": 148225,
+        "pixels": "1598x793"
+      },
+      "detail": null
+    },
+    {
+      "check": "figure_carry_forward_sensitivity",
+      "passed": true,
+      "expected": "non-empty, readable",
+      "actual": {
+        "bytes": 142268,
+        "pixels": "1922x737"
+      },
+      "detail": null
+    },
+    {
+      "check": "figure_daily_ranking_stability",
+      "passed": true,
+      "expected": "non-empty, readable",
+      "actual": {
+        "bytes": 207160,
+        "pixels": "1593x1072"
+      },
+      "detail": null
+    },
+    {
+      "check": "figure_historical_station_ranking",
+      "passed": true,
+      "expected": "non-empty, readable",
+      "actual": {
+        "bytes": 253392,
+        "pixels": "2189x1054"
+      },
+      "detail": null
+    },
+    {
+      "check": "figure_october_december_comparison",
+      "passed": true,
+      "expected": "non-empty, readable",
+      "actual": {
+        "bytes": 226185,
+        "pixels": "1989x896"
+      },
+      "detail": null
+    },
+    {
+      "check": "figure_historical_shortage_map",
+      "passed": true,
+      "expected": "non-empty, readable",
+      "actual": {
+        "bytes": 1227144,
+        "pixels": "2227x1743",
+        "basemap": true,
+        "basemap_note": "8 Esri tiles per layer at zoom 11: World_Light_Gray_Base, World_Light_Gray_Reference",
+        "mapped_stations": 586,
+        "tied_at_rank20_rate": 1,
+        "top20_in_loop_inset": 18,
+        "majority_days_high_marked_in_top20": 11
+      },
+      "detail": null
+    },
+    {
+      "check": "all_csv_outputs_readable",
+      "passed": true,
+      "expected": true,
+      "actual": {
+        "carry_forward_sensitivity.csv": true,
+        "coverage_by_day.csv": true,
+        "daily_ranking_stability.csv": true,
+        "daily_shortage.csv": true,
+        "daily_station_shortage.csv": true,
+        "data_quality.csv": true,
+        "historical_station_ranking.csv": true,
+        "hourly_by_date_shortage.csv": true,
+        "hourly_by_date_shortage_panel.csv": true,
+        "hourly_shortage.csv": true,
+        "interval_distribution.csv": true,
+        "network_events_by_hour.csv": true,
+        "network_gaps.csv": true,
+        "october_december_comparison.csv": true,
+        "october_december_hourly_profile.csv": true,
+        "october_december_matching.csv": true,
+        "persistent_shortage_stations.csv": true,
+        "station_day_coverage_sensitivity.csv": true,
+        "station_identity_mapping.csv": true,
+        "weekday_weekend_shortage.csv": true
+      },
+      "detail": null
+    },
+    {
+      "check": "no_raw_citybikes_data_in_outputs",
+      "passed": true,
+      "expected": [],
+      "actual": [],
+      "detail": null
+    },
+    {
+      "check": "existing_project_and_feedback_outputs_unchanged",
+      "passed": true,
+      "expected": "",
+      "actual": "clean",
+      "detail": null
+    }
+  ]
+}

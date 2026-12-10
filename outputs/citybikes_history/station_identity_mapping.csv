@@ -1,0 +1,14 @@
+citybikes_id,nuid,records,first_utc,last_utc,latest_name,names,all_names,nuids_per_id,ids_per_nuid,relation
+0b05f98636776780068e9e2b3829f353,1827474404723843690,55,2026-10-01 13:10:24,2026-10-31 09:34:32,Public Rack - Peterson Park,1,Public Rack - Peterson Park,2,1,citybikes_id_shared_by_multiple_nuids
+0b05f98636776780068e9e2b3829f353,1827484051430132402,40,2026-10-01 13:10:24,2026-10-28 21:07:30,Public Rack - Forest Glen Station ,1,Public Rack - Forest Glen Station ,2,1,citybikes_id_shared_by_multiple_nuids
+ba2353114e6a7dce006e6792e68cd8dd,1436495109493626544,63,2026-10-01 00:47:22,2026-10-06 18:42:22,Washington Blvd & Peoria St Public Rack,1,Washington Blvd & Peoria St Public Rack,2,1,citybikes_id_shared_by_multiple_nuids
+ba2353114e6a7dce006e6792e68cd8dd,2272079023480114172,837,2026-10-06 19:09:23,2026-10-31 23:52:33,Peoria St & Washington Blvd,1,Peoria St & Washington Blvd,2,1,citybikes_id_shared_by_multiple_nuids
+baf40c5e5e6e9b3d9b038bfa4b9e7be8,1677249871073777806,38,2026-10-01 13:10:24,2026-10-26 21:15:33,Public Rack - Laflin St & 51st St,1,Public Rack - Laflin St & 51st St,2,1,citybikes_id_shared_by_multiple_nuids
+baf40c5e5e6e9b3d9b038bfa4b9e7be8,1715823821144840768,31,2026-10-01 13:10:24,2026-10-27 23:13:32,Public Rack - Laflin St &51st ST,1,Public Rack - Laflin St &51st ST,2,1,citybikes_id_shared_by_multiple_nuids
+06bef0b95628bc577935a10711286c6c,2270170789829036102,19,2026-10-01 15:43:24,2026-10-29 21:36:31,Elmwood Ave & Austin St Overflow Ebike Corral,2,Elmwood Ave & Austin St Overflow Corral | Elmwood Ave & Austin St Overflow Ebike Corral,1,1,one_to_one_renamed
+468a4e11265915c88cc46f1c43264566,2270170789829036104,16,2026-10-01 15:43:24,2026-10-23 15:28:33,Burnham Shores Overflow Ebike Corral,2,Burnham Shores Overflow Ebike Corral | Burnham Shores Overflow Corral,1,1,one_to_one_renamed
+6f80bf6ceff24df87f5d40f5f72db051,2270170789177553556,33,2026-10-01 15:43:24,2026-10-30 11:01:30,Lincolnwood Dr & Central St Overflow Ebike Corral,2,Lincolnwood Dr & Central St Overflow Corral | Lincolnwood Dr & Central St Overflow Ebike Corral,1,1,one_to_one_renamed
+8b33e9b63e39ba09fd56501fbfcb86e0,1933956482619414962,43,2026-10-01 13:10:24,2026-10-29 22:51:33,Kolin Ave & 26th St,2,Kildare Ave & 26th St | Kolin Ave & 26th St,1,1,one_to_one_renamed
+95400ed56218fb38de80c847dc9a2f18,2114129634899669242,368,2026-10-01 05:20:23,2026-10-31 21:57:33,Rockwell/Irving Park Corral,2,Rockwell/Irving Park Corral | Rockwell/Irving Park Hub,1,1,one_to_one_renamed
+9e828316a23985f652ba0042c084455a,2270170792853485600,105,2026-10-01 15:43:24,2026-10-28 04:45:31,Arrington Lagoon Overflow Ebike Corral,2,Arrington Lagoon Overflow Ebike Corral | Arrington Lagoon Overflow Corral,1,1,one_to_one_renamed
+f744a327ec53fac39098cceb01260958,2259051415615903576,518,2026-10-01 11:38:21,2026-10-31 22:01:32,Damen Ave & Rogers St,2,Damen Ave & Rodgers St | Damen Ave & Rogers St,1,1,one_to_one_renamed

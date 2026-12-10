@@ -1,0 +1,70 @@
+{
+  "methodology_note": "October = CityBikes inventory-change events, time-weighted shortage duration / valid duration (6 h carry-forward cap); December = self-collected GBFS snapshots, share of valid regularly sampled observations. Different source, season, method, coverage and eligibility; differences are descriptive, not causal.",
+  "matching": {
+    "october_native_ids": 2082,
+    "december_gbfs_ids": 2085,
+    "exact_id_matches": 2077,
+    "match_rate_of_october_ids": 0.9975984630163305,
+    "october_only_ids": [
+      "1436495109493626544",
+      "1591541115825893018",
+      "2268030828083403430",
+      "a3a42574-a135-11e9-9cda-0a87ae2ba916",
+      "a3a7dc8c-a135-11e9-9cda-0a87ae2ba916"
+    ],
+    "december_only_ids": [
+      "2283585115399584460",
+      "2288747360105795302",
+      "2289849737643835424",
+      "2289939100500246548",
+      "2289939741592814294",
+      "2292904104318641784",
+      "61990c80-6c9e-4345-8afb-eff2b5498050",
+      "8995498f-1209-4b06-9317-01cd695b3b61"
+    ],
+    "coordinate_inconsistent_matches": [],
+    "verified_matches": 2077,
+    "max_distance_verified_m": 98.74861319812027,
+    "ambiguous_ids": "none: nuid unique per October station and station_id unique in December; the 3 CityBikes ids shared by two nuids are irrelevant because matching uses nuid"
+  },
+  "comparable_stations": 561,
+  "comparable_definition": "verified match AND October coverage >= 80% of period hours AND December map eligibility (>= 80% coverage in each December window)",
+  "capacity_equal_share_comparable": 0.9447415329768271,
+  "october_pooled_rel10_rate_comparable": 0.1881613966237029,
+  "december_station_rates_source": "outputs/feedback_revision/extended_station_ranking.csv (committed)",
+  "spearman_rho": 0.38663036645565896,
+  "spearman_p_value": 1.9179519801831476e-21,
+  "spearman_rho_capacity_equal_only": 0.36533613035854473,
+  "capacity_equal_stations": 530,
+  "high_shortage_overlap_rate_ge_50pct": {
+    "october": 5,
+    "december": 97,
+    "both": 3,
+    "jaccard": 0.030303030303030304
+  },
+  "full_shortage_overlap_rate_100pct": {
+    "october": 0,
+    "december": 14,
+    "both": 0,
+    "jaccard": 0.0
+  },
+  "top20_overlap_deterministic": 6,
+  "top20_tie_note": "Within the comparable set: December has 14 stations at 100% and 1 at its 20th-place rate; October has 0 at 100% and 1 at its 20th-place rate.",
+  "december_pooled_rel10_rate_comparable": 0.19648887549892388,
+  "mean_station_rate_october": 0.18737015661211529,
+  "mean_station_rate_december": 0.19636431871999052,
+  "december_overall": {
+    "valid_obs": 2059405,
+    "rel10_shortage_obs": 290197,
+    "rel10_rate": 0.14091303070547076,
+    "source": "outputs/feedback_revision/window_shortage_comparison.csv"
+  },
+  "hourly_profile_note": "December original Silver window is mostly Sunday Dec 6 (most hours observed on one date); compared against October Sundays (4 dates) and all October days.",
+  "october_sundays": [
+    "2026-10-04 00:00:00",
+    "2026-10-11 00:00:00",
+    "2026-10-18 00:00:00",
+    "2026-10-25 00:00:00"
+  ],
+  "hourly_profile_spearman_oct_sundays_vs_december": 0.08086956521739129
+}

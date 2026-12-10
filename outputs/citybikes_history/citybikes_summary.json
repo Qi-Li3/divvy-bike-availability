@@ -1,0 +1,261 @@
+{
+  "source": {
+    "url": "https://data.citybik.es/dumps/by-network/2026/202610-divvy-stats.parquet",
+    "bytes": 14732001,
+    "attribution": "Bike-share data by CityBikes contributors and available from https://data.citybik.es.",
+    "license": "ODbL v1.0"
+  },
+  "target_period_local": "2026-10-01 to 2026-10-30 (30 complete days)",
+  "target_period_utc": [
+    "2026-10-01 05:00:00",
+    "2026-10-31 05:00:00"
+  ],
+  "data_end_utc": "2026-10-31 23:59:31",
+  "network_gaps_over_threshold": 0,
+  "network_gap_threshold_s": 900,
+  "universe_stations": 1185,
+  "possible_station_hours": 853200,
+  "valid_station_hours_6h": 532685.4152777778,
+  "valid_coverage_6h": 0.6243382738839403,
+  "rel10_shortage_station_hours": 90726.01583333334,
+  "rel10_rate": 0.1703181901198153,
+  "rel15_rate": 0.2471005120728711,
+  "rel20_rate": 0.34224944976709837,
+  "fixed_rate": 0.25817567554900855,
+  "empty_rate": 0.06896058902015231,
+  "daily_rel10_rate": {
+    "min": 0.1247444332958935,
+    "max": 0.2335245332103862,
+    "mean_equal_day": 0.17023080766768034,
+    "sd": 0.02268704849652198,
+    "min_date": "2026-10-02 00:00:00",
+    "max_date": "2026-10-11 00:00:00"
+  },
+  "hourly": {
+    "panel_stations": 586,
+    "hours_with_min_adequate_dates": 22,
+    "min_adequate_dates_per_hour": 20,
+    "universe_cells_adequate": 5,
+    "panel_cells_adequate": 662,
+    "cells_total": 720,
+    "peak_hour_equal_day": 11,
+    "peak_rate_equal_day": 0.23250790981902553,
+    "low_hour_equal_day": 7,
+    "low_rate_equal_day": 0.14555732296516358,
+    "universe_peak_hour_pooled": 11,
+    "universe_peak_rate_pooled": 0.19928422304816257,
+    "universe_low_hour_pooled": 7,
+    "universe_low_rate_pooled": 0.1415028760082458,
+    "times_daily_peak": {
+      "0": 1,
+      "1": 1,
+      "2": 0,
+      "3": 0,
+      "4": 0,
+      "5": 0,
+      "6": 0,
+      "7": 0,
+      "8": 0,
+      "9": 1,
+      "10": 2,
+      "11": 6,
+      "12": 0,
+      "13": 1,
+      "14": 1,
+      "15": 2,
+      "16": 0,
+      "17": 0,
+      "18": 1,
+      "19": 1,
+      "20": 0,
+      "21": 0,
+      "22": 0,
+      "23": 1
+    },
+    "dates_with_all_rankable_hours_adequate": 18,
+    "non_rankable_hours": [
+      5,
+      6
+    ]
+  },
+  "weekday_weekend": {
+    "weekday": {
+      "dates": 22,
+      "valid_station_hours": 391173.7758333333,
+      "rel10_pooled_rate": 0.16829262099627246,
+      "rel10_equal_day_mean": 0.16823004123612315,
+      "fixed_pooled_rate": 0.2551791217161894,
+      "empty_pooled_rate": 0.06961917287069218
+    },
+    "weekend": {
+      "dates": 8,
+      "valid_station_hours": 141511.63944444444,
+      "rel10_pooled_rate": 0.17591737281163022,
+      "rel10_equal_day_mean": 0.17573291535446262,
+      "fixed_pooled_rate": 0.2664589042775676,
+      "empty_pooled_rate": 0.06714009755718917
+    }
+  },
+  "ranking": {
+    "eligible_stations": 586,
+    "eligible_at_100pct": 0,
+    "rate_at_rank20": 0.44209939796500514
+  },
+  "stability": {
+    "consistent_set_stations": 242,
+    "consistent_spearman_median": 0.5435801269234722,
+    "consistent_spearman_min": 0.28972992645994244,
+    "consistent_spearman_max": 0.696394445649348,
+    "consistent_top20_overlap_median": 7.0,
+    "consistent_top20_jaccard_median": 0.21212121212121213,
+    "consistent_jaccard_high_median": 0.23809523809523808,
+    "consistent_jaccard_100pct_median": 1.0,
+    "consistent_tied_at_rank20_median": 1.0,
+    "pairwise_stations_min": 436,
+    "pairwise_stations_max": 567,
+    "pairwise_spearman_median": 0.5646742147934872,
+    "classification_counts": {
+      "intermittent_high_shortage": 371,
+      "insufficient_observed_days": 246,
+      "never_high_shortage": 194
+    },
+    "classification_rule": "well-observed day = station-day coverage >= 80%; high = relative shortage >= 50% of valid time; persistent = high on >= 80% of well-observed days; requires >= 20 well-observed days",
+    "persistence_share_sensitivity": {
+      "high_on_ge_50pct_of_days": 16,
+      "high_on_ge_60pct_of_days": 10,
+      "high_on_ge_70pct_of_days": 1,
+      "high_on_ge_80pct_of_days": 0
+    },
+    "stations_with_ge20_well_observed_days": 565,
+    "max_share_days_high": 0.7931034482758621,
+    "within_station_daily_sd_median": 0.1631065447166268
+  },
+  "carry_forward": [
+    {
+      "policy_order": 1,
+      "policy": "1h_cap",
+      "valid_station_hours": 309810.71,
+      "valid_coverage": 0.363116162681669,
+      "rel10_shortage_station_hours": 54986.54583333333,
+      "rel10_shortage_rate": 0.1774843285221913,
+      "fixed_shortage_rate": 0.24800551780651983,
+      "empty_rate": 0.06435301610816202,
+      "valid_excluded_vs_uncapped_station_hours": 523512.7663888889,
+      "rel10_share_of_excluded": 0.1502931660173952,
+      "stations_meeting_overall_coverage": 92,
+      "spearman_station_rates_vs_6h_primary_on_6h_eligible": 0.9682369746224915
+    },
+    {
+      "policy_order": 2,
+      "policy": "6h_cap_primary",
+      "valid_station_hours": 532685.4152777778,
+      "valid_coverage": 0.6243382738839403,
+      "rel10_shortage_station_hours": 90726.01583333334,
+      "rel10_shortage_rate": 0.17031819011981533,
+      "fixed_shortage_rate": 0.25817567554900855,
+      "empty_rate": 0.06896058902015231,
+      "valid_excluded_vs_uncapped_station_hours": 300638.06111111114,
+      "rel10_share_of_excluded": 0.1428326172421689,
+      "stations_meeting_overall_coverage": 586,
+      "spearman_station_rates_vs_6h_primary_on_6h_eligible": 1.0
+    },
+    {
+      "policy_order": 3,
+      "policy": "24h_cap",
+      "valid_station_hours": 691142.3627777778,
+      "valid_coverage": 0.8100590281033495,
+      "rel10_shortage_station_hours": 110769.1975,
+      "rel10_shortage_rate": 0.16026972656517005,
+      "fixed_shortage_rate": 0.2679619890146559,
+      "empty_rate": 0.06746606939806925,
+      "valid_excluded_vs_uncapped_station_hours": 142181.1136111111,
+      "rel10_share_of_excluded": 0.16104628007819347,
+      "stations_meeting_overall_coverage": 799,
+      "spearman_station_rates_vs_6h_primary_on_6h_eligible": 0.9977311272824355
+    },
+    {
+      "policy_order": 4,
+      "policy": "uncapped_network_supported",
+      "valid_station_hours": 833323.4763888889,
+      "valid_coverage": 0.9767035588242955,
+      "rel10_shortage_station_hours": 133666.93694444443,
+      "rel10_shortage_rate": 0.1604022216242781,
+      "fixed_shortage_rate": 0.28882038559712764,
+      "empty_rate": 0.07496069199338513,
+      "valid_excluded_vs_uncapped_station_hours": 0.0,
+      "rel10_share_of_excluded": null,
+      "stations_meeting_overall_coverage": 1160,
+      "spearman_station_rates_vs_6h_primary_on_6h_eligible": 0.9974473318383037
+    }
+  ],
+  "october_december": {
+    "methodology_note": "October = CityBikes inventory-change events, time-weighted shortage duration / valid duration (6 h carry-forward cap); December = self-collected GBFS snapshots, share of valid regularly sampled observations. Different source, season, method, coverage and eligibility; differences are descriptive, not causal.",
+    "matching": {
+      "october_native_ids": 2082,
+      "december_gbfs_ids": 2085,
+      "exact_id_matches": 2077,
+      "match_rate_of_october_ids": 0.9975984630163305,
+      "october_only_ids": [
+        "1436495109493626544",
+        "1591541115825893018",
+        "2268030828083403430",
+        "a3a42574-a135-11e9-9cda-0a87ae2ba916",
+        "a3a7dc8c-a135-11e9-9cda-0a87ae2ba916"
+      ],
+      "december_only_ids": [
+        "2283585115399584460",
+        "2288747360105795302",
+        "2289849737643835424",
+        "2289939100500246548",
+        "2289939741592814294",
+        "2292904104318641784",
+        "61990c80-6c9e-4345-8afb-eff2b5498050",
+        "8995498f-1209-4b06-9317-01cd695b3b61"
+      ],
+      "coordinate_inconsistent_matches": [],
+      "verified_matches": 2077,
+      "max_distance_verified_m": 98.74861319812027,
+      "ambiguous_ids": "none: nuid unique per October station and station_id unique in December; the 3 CityBikes ids shared by two nuids are irrelevant because matching uses nuid"
+    },
+    "comparable_stations": 561,
+    "comparable_definition": "verified match AND October coverage >= 80% of period hours AND December map eligibility (>= 80% coverage in each December window)",
+    "capacity_equal_share_comparable": 0.9447415329768271,
+    "october_pooled_rel10_rate_comparable": 0.1881613966237029,
+    "december_station_rates_source": "outputs/feedback_revision/extended_station_ranking.csv (committed)",
+    "spearman_rho": 0.38663036645565896,
+    "spearman_p_value": 1.9179519801831476e-21,
+    "spearman_rho_capacity_equal_only": 0.36533613035854473,
+    "capacity_equal_stations": 530,
+    "high_shortage_overlap_rate_ge_50pct": {
+      "october": 5,
+      "december": 97,
+      "both": 3,
+      "jaccard": 0.030303030303030304
+    },
+    "full_shortage_overlap_rate_100pct": {
+      "october": 0,
+      "december": 14,
+      "both": 0,
+      "jaccard": 0.0
+    },
+    "top20_overlap_deterministic": 6,
+    "top20_tie_note": "Within the comparable set: December has 14 stations at 100% and 1 at its 20th-place rate; October has 0 at 100% and 1 at its 20th-place rate.",
+    "december_pooled_rel10_rate_comparable": 0.19648887549892388,
+    "mean_station_rate_october": 0.18737015661211529,
+    "mean_station_rate_december": 0.19636431871999052,
+    "december_overall": {
+      "valid_obs": 2059405,
+      "rel10_shortage_obs": 290197,
+      "rel10_rate": 0.14091303070547076,
+      "source": "outputs/feedback_revision/window_shortage_comparison.csv"
+    },
+    "hourly_profile_note": "December original Silver window is mostly Sunday Dec 6 (most hours observed on one date); compared against October Sundays (4 dates) and all October days.",
+    "october_sundays": [
+      "2026-10-04 00:00:00",
+      "2026-10-11 00:00:00",
+      "2026-10-18 00:00:00",
+      "2026-10-25 00:00:00"
+    ],
+    "hourly_profile_spearman_oct_sundays_vs_december": 0.08086956521739129
+  }
+}

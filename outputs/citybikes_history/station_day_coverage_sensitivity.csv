@@ -1,0 +1,6 @@
+coverage_threshold,stations_all_30_days,stations_ge_25_days,stations_ge_20_days,station_days_meeting
+0.5,534,652,700,22669
+0.6,475,611,655,20910
+0.7,367,574,614,19394
+0.8,242,491,565,17526
+0.9,88,350,453,14656
