@@ -701,7 +701,7 @@ The 1,320 rows/s figure applies **only to batch 35**. It is not the sustained av
   - a short repo walkthrough.
 - Submit the GitHub repository link, a ZIP of code/SQL/slides/materials (no raw data), and the MP4/Zoom recording.
 
-See [`docs/recording_checklist.md`](docs/recording_checklist.md) and [`presentation/speaker_script.md`](presentation/speaker_script.md) for the demo sequence. Never show or commit keys, passwords, tokens or connection strings.
+See [`docs/recording_checklist.md`](docs/recording_checklist.md) and [`presentation/Speaker_Notes.md`](presentation/Speaker_Notes.md) for the demo sequence. Never show or commit keys, passwords, tokens or connection strings.
 
 ## 16. Resource shutdown and cleanup
 

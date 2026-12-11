@@ -1,6 +1,6 @@
 # Recording checklist
 
-Use the final `presentation/Divvy_Final_Presentation.pptx` and its speaker notes. See `presentation/speaker_script.md` for the full script and demo commands.
+Use the final `presentation/Divvy_Final_Presentation.pptx` and its speaker notes. See `presentation/Speaker_Notes.md` for the full script and demo commands.
 
 - [ ] Confirm final frozen results are present in `outputs/`, and original Silver batches 0–90 are available locally if running the Q2 query.
 - [ ] Verify Cloud Scheduler and latest Bronze objects; keep Dataproc stopped unless a new live streaming demonstration is specifically needed.
